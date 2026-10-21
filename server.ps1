@@ -1273,6 +1273,9 @@ while ($listener.IsListening) {
             $response.StatusCode = 200
             $response.ContentType = $mime
             $response.Headers.Add("Access-Control-Allow-Origin", "*")
+            $response.Headers.Add("Cache-Control", "no-cache, no-store, must-revalidate")
+            $response.Headers.Add("Pragma", "no-cache")
+            $response.Headers.Add("Expires", "0")
             $response.ContentLength64 = $fileBytes.Length
             $response.OutputStream.Write($fileBytes, 0, $fileBytes.Length)
             $response.OutputStream.Close()

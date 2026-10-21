@@ -683,7 +683,7 @@ function initMobileMenu() {
         });
 
         window.addEventListener('resize', () => {
-            if (window.innerWidth > 992 && navLinks.classList.contains('active')) {
+            if (window.innerWidth > 1024 && navLinks.classList.contains('active')) {
                 closeMenu();
             }
         });
