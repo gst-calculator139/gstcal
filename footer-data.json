@@ -1,0 +1,115 @@
+﻿{
+    "about":  {
+                  "logo":  "logo-dark.png",
+                  "logoAlt":  "gst calculater",
+                  "title":  "GST Calculater India",
+                  "description":  "Built for Indian small businesses, freelancers, accountants, and everyday shoppers who want clear, trustworthy indirect tax calculations without the headache.",
+                  "standards":  "CBIC \u0026 GST Council of India",
+                  "scope":  "Intra-State (CGST+SGST) \u0026 Inter-State (IGST)",
+                  "jurisdiction":  "Republic of India"
+              },
+    "col2":  {
+                 "title":  "Quick Links",
+                 "links":  [
+                               {
+                                   "label":  "Online GST Calculater",
+                                   "url":  "index.html"
+                               },
+                               {
+                                   "label":  "GST Rate Slabs (0%-28%)",
+                                   "url":  "gst-rates.html"
+                               },
+                               {
+                                   "label":  "Calculation Formulas",
+                                   "url":  "gst-formulas.html"
+                               },
+                               {
+                                   "label":  "HSN / SAC Code Finder",
+                                   "url":  "hsn-sac-finder.html"
+                               },
+                               {
+                                   "label":  "Dual GST Comprehensive Guide",
+                                   "url":  "gst-guide.html"
+                               },
+                               {
+                                   "label":  "Blog \u0026 Case Studies",
+                                   "url":  "blog.html"
+                               },
+                               {
+                                   "label":  "Frequently Asked Questions",
+                                   "url":  "faq.html"
+                               }
+                           ]
+             },
+    "col3":  {
+                 "title":  "Guides \u0026 Advice",
+                 "links":  [
+                               {
+                                   "label":  "CGST, SGST \u0026 IGST Differences",
+                                   "url":  "gst-guide.html#dualGst"
+                               },
+                               {
+                                   "label":  "Input Tax Credit (ITC) Rules",
+                                   "url":  "gst-guide.html#itc"
+                               },
+                               {
+                                   "label":  "Multi-Slab Comparison",
+                                   "url":  "gst-rates.html#matrix"
+                               },
+                               {
+                                   "label":  "Adding GST to Base Cost",
+                                   "url":  "gst-formulas.html#addGst"
+                               },
+                               {
+                                   "label":  "Removing GST from MRP",
+                                   "url":  "gst-formulas.html#removeGst"
+                               },
+                               {
+                                   "label":  "Late Fee Penalties",
+                                   "url":  "faq.html#lateFee"
+                               }
+                           ]
+             },
+    "col4":  {
+                 "title":  "Government Portals",
+                 "description":  "Official portals for return filing, GSTIN verification, and department circulars:",
+                 "links":  [
+                               {
+                                   "label":  "Official GST Portal ↗",
+                                   "url":  "https://www.gst.gov.in",
+                                   "type":  "primary",
+                                   "target":  "_blank"
+                               },
+                               {
+                                   "label":  "CBIC GST Portal ↗",
+                                   "url":  "https://cbic-gst.gov.in",
+                                   "type":  "secondary",
+                                   "target":  "_blank"
+                               },
+                               {
+                                   "label":  "Verify GSTIN Status ↗",
+                                   "url":  "https://services.gst.gov.in/services/searchtp",
+                                   "type":  "secondary",
+                                   "target":  "_blank"
+                               }
+                           ]
+             },
+    "bottom":  {
+                   "copyright":  "© 2026 GST Calculater India. Free, Open Tax Estimation Utility. Non-Government Entity.",
+                   "links":  [
+                                 {
+                                     "label":  "Privacy Notice",
+                                     "url":  "index.html"
+                                 },
+                                 {
+                                     "label":  "Terms of Service",
+                                     "url":  "index.html"
+                                 },
+                                 {
+                                     "label":  "Statutory Disclaimer",
+                                     "url":  "index.html"
+                                 }
+                             ],
+                   "disclaimer":  "This utility is designed for estimation and educational compliance under Indian GST laws (CGST, SGST, IGST). Always verify formal filings with registered tax practitioners."
+               }
+}

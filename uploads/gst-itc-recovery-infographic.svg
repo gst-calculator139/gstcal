@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="50%" stop-color="#111c38" />
+      <stop offset="100%" stop-color="#042f2e" />
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.95" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f766e" />
+      <stop offset="100%" stop-color="#14b8a6" />
+    </linearGradient>
+    <linearGradient id="glowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#0f766e" stop-opacity="0" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000000" flood-opacity="0.5" />
+    </filter>
+  </defs>
+
+  <!-- Background Canvas -->
+  <rect width="800" height="450" fill="url(#bgGrad)" />
+
+  <!-- Ambient Glow Circles -->
+  <circle cx="680" cy="120" r="180" fill="url(#glowGrad)" />
+  <circle cx="120" cy="360" r="140" fill="url(#glowGrad)" />
+
+  <!-- Grid Accent Lines -->
+  <path d="M 50 0 L 50 450 M 150 0 L 150 450 M 250 0 L 250 450 M 350 0 L 350 450 M 450 0 L 450 450 M 550 0 L 550 450 M 650 0 L 650 450 M 750 0 L 750 450" stroke="#334155" stroke-width="0.5" stroke-opacity="0.3" stroke-dasharray="4 8" />
+  <path d="M 0 60 L 800 60 M 0 140 L 800 140 M 0 220 L 800 220 M 0 300 L 800 300 M 0 380 L 800 380" stroke="#334155" stroke-width="0.5" stroke-opacity="0.3" stroke-dasharray="4 8" />
+
+  <!-- Main Left Card: Article Highlight -->
+  <g filter="url(#shadow)">
+    <rect x="60" y="60" width="400" height="330" rx="16" fill="url(#cardGrad)" stroke="#334155" stroke-width="1.5" />
+    
+    <!-- Top Pill Badge -->
+    <rect x="85" y="85" width="165" height="26" rx="13" fill="#0f766e" fill-opacity="0.3" stroke="#14b8a6" stroke-width="1" />
+    <text x="167" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#2dd4bf" text-anchor="middle" letter-spacing="1">INPUT TAX CREDIT</text>
+
+    <!-- Reading Time Tag -->
+    <text x="430" y="103" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" fill="#94a3b8" text-anchor="end">⏱ 6 MIN READ</text>
+
+    <!-- Card Headline -->
+    <text x="85" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="800" fill="#f8fafc">Recover 100% Eligible ITC</text>
+    <text x="85" y="180" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="700" fill="#14b8a6">Using GST Calculater Models</text>
+
+    <text x="85" y="215" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#cbd5e1" width="340">
+      <tspan x="85" dy="0">Stop margin leakages from missing vendor invoices.</tspan>
+      <tspan x="85" dy="20">Master automated 3-way GSTR-2B matching</tspan>
+      <tspan x="85" dy="20">and safeguard operating cash flows.</tspan>
+    </text>
+
+    <!-- Bottom Metric Row -->
+    <rect x="85" y="295" width="350" height="65" rx="10" fill="#0b1329" stroke="#1e293b" />
+    <text x="105" y="322" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#94a3b8">ESTIMATED RECOVERY</text>
+    <text x="105" y="347" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="800" fill="#22c55e">₹18.4 Lakh</text>
+
+    <line x1="240" y1="305" x2="240" y2="350" stroke="#334155" stroke-width="1" />
+
+    <text x="260" y="322" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#94a3b8">AUDIT ACCURACY</text>
+    <text x="260" y="347" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="800" fill="#38bdf8">100.0%</text>
+  </g>
+
+  <!-- Right Side Visual Illustration: Reconciliation Flow -->
+  <g filter="url(#shadow)">
+    <!-- Right Container Box -->
+    <rect x="490" y="60" width="250" height="330" rx="16" fill="url(#cardGrad)" stroke="#334155" stroke-width="1.5" />
+    
+    <!-- Header -->
+    <rect x="490" y="60" width="250" height="44" rx="16" fill="#1e293b" />
+    <circle cx="515" cy="82" r="5" fill="#ef4444" />
+    <circle cx="530" cy="82" r="5" fill="#f59e0b" />
+    <circle cx="545" cy="82" r="5" fill="#10b981" />
+    <text x="635" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#cbd5e1" text-anchor="middle">GSTR-2B MATCHING</text>
+
+    <!-- Step 1: Purchase Register -->
+    <g transform="translate(510, 120)">
+      <rect width="210" height="42" rx="8" fill="#0f172a" stroke="#334155" />
+      <circle cx="20" cy="21" r="10" fill="#0f766e" />
+      <text x="20" y="25" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+      <text x="40" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#f8fafc">Purchase Register</text>
+      <text x="40" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" fill="#94a3b8">Internal Books: ₹1.42 Cr</text>
+      <text x="195" y="26" font-size="12" fill="#22c55e" text-anchor="end">✓</text>
+    </g>
+
+    <!-- Connector 1 -->
+    <path d="M 615 162 L 615 178" stroke="#14b8a6" stroke-width="2" stroke-dasharray="3 3" />
+
+    <!-- Step 2: Vendor GSTR-1 Upload -->
+    <g transform="translate(510, 180)">
+      <rect width="210" height="42" rx="8" fill="#0f172a" stroke="#334155" />
+      <circle cx="20" cy="21" r="10" fill="#0284c7" />
+      <text x="20" y="25" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+      <text x="40" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#f8fafc">Supplier GSTR-1</text>
+      <text x="40" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" fill="#94a3b8">Auto-drafted into 2B</text>
+      <text x="195" y="26" font-size="12" fill="#22c55e" text-anchor="end">✓</text>
+    </g>
+
+    <!-- Connector 2 -->
+    <path d="M 615 222 L 615 238" stroke="#14b8a6" stroke-width="2" stroke-dasharray="3 3" />
+
+    <!-- Step 3: Tax Credit Disbursed -->
+    <g transform="translate(510, 240)">
+      <rect width="210" height="42" rx="8" fill="#064e3b" stroke="#10b981" />
+      <circle cx="20" cy="21" r="10" fill="#10b981" />
+      <text x="20" y="25" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+      <text x="40" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#ecfdf5">ITC Set-off in 3B</text>
+      <text x="40" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" fill="#a7f3d0">Net Cash Outflow Saved</text>
+      <text x="195" y="26" font-size="12" fill="#34d399" text-anchor="end">★</text>
+    </g>
+
+    <!-- Verified Badge -->
+    <rect x="525" y="315" width="180" height="45" rx="8" fill="url(#accentGrad)" />
+    <text x="615" y="335" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="800" fill="#ffffff" text-anchor="middle">RULE 36(4) COMPLIANT</text>
+    <text x="615" y="349" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9" font-weight="600" fill="#ccfbf1" text-anchor="middle">ZERO UNMATCHED NOTICES</text>
+  </g>
+</svg>

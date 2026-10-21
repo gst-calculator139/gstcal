@@ -1,0 +1,125 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://gstcalculator.in/blog-post.html</loc>
+    <lastmod>2026-10-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gstcalculator.in/logo.png</image:loc>
+      <image:title>GST Calculater</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gstcalculator.in/blog.html</loc>
+    <lastmod>2026-10-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gstcalculator.in/logo.png</image:loc>
+      <image:title>GST Calculater</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gstcalculator.in/faq.html</loc>
+    <lastmod>2026-10-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gstcalculator.in/logo.png</image:loc>
+      <image:title>GST Calculater</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gstcalculator.in/gst-formulas.html</loc>
+    <lastmod>2026-10-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gstcalculator.in/logo.png</image:loc>
+      <image:title>GST Calculater</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gstcalculator.in/gst-guide.html</loc>
+    <lastmod>2026-10-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gstcalculator.in/logo.png</image:loc>
+      <image:title>GST Calculater</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gstcalculator.in/gst-rates.html</loc>
+    <lastmod>2026-10-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gstcalculator.in/logo.png</image:loc>
+      <image:title>GST Calculater</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gstcalculator.in/hsn-sac-finder.html</loc>
+    <lastmod>2026-10-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gstcalculator.in/logo.png</image:loc>
+      <image:title>GST Calculater</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gstcalculator.in/</loc>
+    <lastmod>2026-10-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://gstcalculator.in/logo.png</image:loc>
+      <image:title>GST Calculater</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gstcalculator.in/blog-post.html?post=msme-itc-recovery-gst-calculater-guide</loc>
+    <lastmod>2026-10-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gstcalculator.in/uploads/gst-itc-recovery-infographic.svg</image:loc>
+      <image:title>How MSME Manufacturers Recover 100% Eligible ITC Using an Automated GST Calculater Workflow</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gstcalculator.in/blog-post.html?post=inverted-duty-structure-refund-gst-calculater</loc>
+    <lastmod>2026-10-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gstcalculator.in/images/blog-inverted-duty.svg</image:loc>
+      <image:title>Step-by-Step Guide to Inverted Duty Structure Refunds: Maximizing Working Capital with GST Calculater</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gstcalculator.in/blog-post.html?post=einvoicing-dynamic-qr-code-compliance-guide</loc>
+    <lastmod>2026-10-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gstcalculator.in/images/blog-einvoicing-guide.svg</image:loc>
+      <image:title>E-Invoicing and Dynamic QR Code Norms for FY 2026-27: Critical Checklist for Indian Businesses</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gstcalculator.in/blog-post.html?post=composite-vs-regular-gst-scheme-comparison</loc>
+    <lastmod>2026-10-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gstcalculator.in/images/blog-composite-regular.svg</image:loc>
+      <image:title>Composite vs Regular Scheme in 2026: Financial Comparison Model and Threshold Analysis</image:title>
+    </image:image>
+  </url>
+
+</urlset>

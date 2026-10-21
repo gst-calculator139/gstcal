@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="50%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#14532d" />
+    </linearGradient>
+    <linearGradient id="cardGrad3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.95" />
+    </linearGradient>
+    <linearGradient id="amberGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d97706" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+    <linearGradient id="glowGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#0f766e" stop-opacity="0" />
+    </linearGradient>
+    <filter id="shadow3" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000000" flood-opacity="0.5" />
+    </filter>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bgGrad3)" />
+  <circle cx="680" cy="140" r="180" fill="url(#glowGrad3)" />
+  <circle cx="120" cy="380" r="140" fill="url(#glowGrad3)" />
+
+  <path d="M 50 0 L 50 450 M 150 0 L 150 450 M 250 0 L 250 450 M 350 0 L 350 450 M 450 0 L 450 450 M 550 0 L 550 450 M 650 0 L 650 450 M 750 0 L 750 450" stroke="#334155" stroke-width="0.5" stroke-opacity="0.3" stroke-dasharray="4 8" />
+
+  <!-- Left Card -->
+  <g filter="url(#shadow3)">
+    <rect x="60" y="60" width="400" height="330" rx="16" fill="url(#cardGrad3)" stroke="#334155" stroke-width="1.5" />
+
+    <rect x="85" y="85" width="165" height="26" rx="13" fill="#059669" fill-opacity="0.25" stroke="#10b981" stroke-width="1" />
+    <text x="167" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#34d399" text-anchor="middle" letter-spacing="1">E-INVOICING &amp; B2B</text>
+    <text x="430" y="103" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" fill="#94a3b8" text-anchor="end">⏱ 7 MIN READ</text>
+
+    <text x="85" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="800" fill="#f8fafc">E-Invoicing &amp; QR Norms</text>
+    <text x="85" y="180" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="700" fill="#34d399">Compliance Checklist 2026-27</text>
+
+    <text x="85" y="215" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#cbd5e1">
+      <tspan x="85" dy="0">Mandatory IRN generation, real-time B2B</tspan>
+      <tspan x="85" dy="20">portal validation, and dynamic B2C QR codes.</tspan>
+      <tspan x="85" dy="20">Ensure every tax invoice is fully audit-proof.</tspan>
+    </text>
+
+    <rect x="85" y="295" width="350" height="65" rx="10" fill="#0b1329" stroke="#1e293b" />
+    <text x="105" y="322" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#94a3b8">THRESHOLD TRIGGER</text>
+    <text x="105" y="347" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="800" fill="#f59e0b">&gt; ₹5 Crore</text>
+
+    <line x1="240" y1="305" x2="240" y2="350" stroke="#334155" stroke-width="1" />
+
+    <text x="260" y="322" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#94a3b8">IRN GENERATION</text>
+    <text x="260" y="347" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="800" fill="#22c55e">Instant &amp; Real-time</text>
+  </g>
+
+  <!-- Right Visual: Digital Invoice & QR Code -->
+  <g filter="url(#shadow3)">
+    <rect x="490" y="60" width="250" height="330" rx="16" fill="url(#cardGrad3)" stroke="#334155" stroke-width="1.5" />
+
+    <rect x="490" y="60" width="250" height="44" rx="16" fill="#1e293b" />
+    <text x="615" y="87" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#cbd5e1" text-anchor="middle">IRP VERIFIED INVOICE</text>
+
+    <!-- Simulated QR Code -->
+    <g transform="translate(565, 120)">
+      <rect width="100" height="100" rx="8" fill="#ffffff" />
+      <!-- QR Blocks -->
+      <rect x="10" y="10" width="24" height="24" fill="#0f172a" />
+      <rect x="14" y="14" width="16" height="16" fill="#ffffff" />
+      <rect x="17" y="17" width="10" height="10" fill="#0f172a" />
+
+      <rect x="66" y="10" width="24" height="24" fill="#0f172a" />
+      <rect x="70" y="14" width="16" height="16" fill="#ffffff" />
+      <rect x="73" y="17" width="10" height="10" fill="#0f172a" />
+
+      <rect x="10" y="66" width="24" height="24" fill="#0f172a" />
+      <rect x="14" y="70" width="16" height="16" fill="#ffffff" />
+      <rect x="17" y="73" width="10" height="10" fill="#0f172a" />
+
+      <!-- QR Pattern dots -->
+      <rect x="40" y="15" width="8" height="8" fill="#0f172a" />
+      <rect x="52" y="25" width="8" height="8" fill="#0f172a" />
+      <rect x="42" y="42" width="16" height="16" fill="#0f766e" />
+      <rect x="66" y="50" width="8" height="12" fill="#0f172a" />
+      <rect x="78" y="75" width="10" height="10" fill="#0f172a" />
+      <rect x="42" y="70" width="14" height="8" fill="#0f172a" />
+    </g>
+
+    <!-- IRN Hash Box -->
+    <g transform="translate(510, 235)">
+      <rect width="210" height="48" rx="8" fill="#0f172a" stroke="#334155" />
+      <text x="10" y="20" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9" font-weight="700" fill="#94a3b8">INVOICE REFERENCE NUMBER (IRN)</text>
+      <text x="10" y="37" font-family="monospace" font-size="10" font-weight="700" fill="#2dd4bf">b4c79f18a2...98de</text>
+      <text x="195" y="32" font-size="14" fill="#10b981" text-anchor="end">🔒</text>
+    </g>
+
+    <!-- Status Pill -->
+    <rect x="510" y="300" width="210" height="32" rx="8" fill="#064e3b" stroke="#10b981" />
+    <text x="615" y="321" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#a7f3d0" text-anchor="middle">✓ E-WAY BILL AUTO-POPULATED</text>
+
+    <!-- Council Directive Tag -->
+    <text x="615" y="360" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" fill="#94a3b8" text-anchor="middle">GST Council Directive No. 01/2026</text>
+  </g>
+</svg>

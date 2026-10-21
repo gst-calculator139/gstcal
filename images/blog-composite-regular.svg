@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="50%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#1e1b4b" />
+    </linearGradient>
+    <linearGradient id="cardGrad4" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.95" />
+    </linearGradient>
+    <linearGradient id="blueGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <linearGradient id="glowGrad4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0" />
+    </linearGradient>
+    <filter id="shadow4" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000000" flood-opacity="0.5" />
+    </filter>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bgGrad4)" />
+  <circle cx="700" cy="120" r="190" fill="url(#glowGrad4)" />
+  <circle cx="100" cy="380" r="140" fill="url(#glowGrad4)" />
+
+  <path d="M 50 0 L 50 450 M 150 0 L 150 450 M 250 0 L 250 450 M 350 0 L 350 450 M 450 0 L 450 450 M 550 0 L 550 450 M 650 0 L 650 450 M 750 0 L 750 450" stroke="#334155" stroke-width="0.5" stroke-opacity="0.3" stroke-dasharray="4 8" />
+
+  <!-- Left Card -->
+  <g filter="url(#shadow4)">
+    <rect x="60" y="60" width="400" height="330" rx="16" fill="url(#cardGrad4)" stroke="#334155" stroke-width="1.5" />
+
+    <rect x="85" y="85" width="150" height="26" rx="13" fill="#2563eb" fill-opacity="0.25" stroke="#38bdf8" stroke-width="1" />
+    <text x="160" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#7dd3fc" text-anchor="middle" letter-spacing="1">TAX STRATEGY</text>
+    <text x="430" y="103" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" fill="#94a3b8" text-anchor="end">⏱ 5 MIN READ</text>
+
+    <text x="85" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="800" fill="#f8fafc">Composite vs Regular</text>
+    <text x="85" y="180" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="700" fill="#38bdf8">Financial Comparison 2026</text>
+
+    <text x="85" y="215" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#cbd5e1">
+      <tspan x="85" dy="0">Should your small business opt for the 1% flat</tspan>
+      <tspan x="85" dy="20">turnover tax, or pass input tax credit to clients?</tspan>
+      <tspan x="85" dy="20">Mathematical break-even models revealed.</tspan>
+    </text>
+
+    <rect x="85" y="295" width="350" height="65" rx="10" fill="#0b1329" stroke="#1e293b" />
+    <text x="105" y="322" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#94a3b8">TURNOVER CEILING</text>
+    <text x="105" y="347" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="800" fill="#38bdf8">₹1.5 Crore</text>
+
+    <line x1="240" y1="305" x2="240" y2="350" stroke="#334155" stroke-width="1" />
+
+    <text x="260" y="322" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#94a3b8">FLAT COMPOSITE RATE</text>
+    <text x="260" y="347" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="800" fill="#22c55e">1% (Mfg/Trd)</text>
+  </g>
+
+  <!-- Right Visual: Side-by-Side Scheme Comparison -->
+  <g filter="url(#shadow4)">
+    <rect x="490" y="60" width="250" height="330" rx="16" fill="url(#cardGrad4)" stroke="#334155" stroke-width="1.5" />
+
+    <rect x="490" y="60" width="250" height="44" rx="16" fill="#1e293b" />
+    <text x="615" y="87" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#cbd5e1" text-anchor="middle">DECISION MATRIX</text>
+
+    <!-- Scheme 1: Composite -->
+    <g transform="translate(510, 120)">
+      <rect width="210" height="65" rx="8" fill="#0f172a" stroke="#2563eb" stroke-width="1" />
+      <text x="12" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#60a5fa">Composition Scheme</text>
+      <text x="12" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" fill="#94a3b8">• 1% Turnover Tax (Quarterly CMP-08)</text>
+      <text x="12" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" fill="#f87171">• Cannot charge GST or claim ITC</text>
+    </g>
+
+    <!-- VS Divider -->
+    <circle cx="615" cy="205" r="14" fill="#1e293b" stroke="#334155" />
+    <text x="615" y="209" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="800" fill="#94a3b8" text-anchor="middle">VS</text>
+
+    <!-- Scheme 2: Regular -->
+    <g transform="translate(510, 230)">
+      <rect width="210" height="65" rx="8" fill="#0f172a" stroke="#10b981" stroke-width="1" />
+      <text x="12" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#34d399">Regular Taxpayer Scheme</text>
+      <text x="12" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" fill="#94a3b8">• Standard Slabs (5%, 12%, 18%, 28%)</text>
+      <text x="12" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" fill="#38bdf8">• 100% ITC Passthrough on Purchases</text>
+    </g>
+
+    <!-- Bottom Recommendation -->
+    <rect x="510" y="315" width="210" height="42" rx="8" fill="url(#blueGrad)" />
+    <text x="615" y="334" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="800" fill="#ffffff" text-anchor="middle">B2B SUPPLIERS PREFER REGULAR</text>
+    <text x="615" y="348" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" font-weight="600" fill="#e0f2fe" text-anchor="middle">RETAIL CONSUMERS PREFER COMPOSITION</text>
+  </g>
+</svg>

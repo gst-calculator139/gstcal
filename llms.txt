@@ -1,0 +1,68 @@
+# Online GST Calculater India
+
+> Online GST Calculater India (https://gstcalculator.in) is an enterprise-grade indirect tax calculation and compliance reference platform for Indian Goods and Services Tax (GST) under the oversight of the Central Board of Indirect Taxes and Customs (CBIC) and the GST Council of India (FY 2026-27).
+
+## Core Pages & Calculators
+
+- [Online GST Calculater](https://gstcalculator.in/): Primary interactive calculator to compute GST inclusive and exclusive prices with automatic CGST, SGST, and IGST breakdowns, live dynamic mathematical formulas, and Indian Rupee words converter.
+- [GST Rate Slabs (2026-27)](https://gstcalculator.in/gst-rates.html): Comprehensive statutory guide covering 0%, 3%, 5%, 12%, 18%, and 28% tax slabs, compensation cess on luxury and demerit goods, and an interactive cross-slab impact matrix.
+- [GST Calculation Formulas](https://gstcalculator.in/gst-formulas.html): Step-by-step mathematical formulas to add GST (exclusive pricing), deduct GST from MRP (inclusive pricing), and calculate intra-state (CGST+SGST) vs inter-state (IGST) liabilities with algebraic proofs and worked invoice examples.
+- [HSN & SAC Code Finder](https://gstcalculator.in/hsn-sac-finder.html): Real-time searchable directory of physical commodity HSN codes and commercial SAC codes with rules for 4, 6, and 8-digit invoice requirements.
+- [Complete GST Guide](https://gstcalculator.in/gst-guide.html): Comprehensive handbook on the Dual GST architecture, Input Tax Credit (ITC) utilization hierarchy under Section 49, and Reverse Charge Mechanism (RCM) provisions.
+- [Blog, Real Stats & Case Studies](https://gstcalculator.in/blog.html): Data-driven research articles, official Ministry of Finance revenue collection milestones (₹20.18+ Lakh Crore), and empirical business case studies (MSME ITC recovery, SaaS export LUT, GTA RCM optimization).
+- [Frequently Asked Questions (FAQ)](https://gstcalculator.in/faq.html): Direct, snippet-ready answers (AEO/AIO) covering manual calculations, late fee penalties, penal interest on net cash liabilities, and GSTIN registration.
+
+## Official Indian GST Statistics (Empirical Data)
+
+- **Gross Annual GST Revenue:** Surpassed ₹20.18 Lakh Crore (FY 2024-25 / 2025-26) with an average monthly run-rate between ₹1.82 - ₹2.10 Lakh Crore.
+- **Active Taxpayer Base:** 1.46+ Crore registered enterprises on the GSTN common portal.
+- **Compliance Ratio:** GSTR-3B monthly filing compliance averaging 89.4% by statutory due date.
+- **Inter-State Freight:** 10.3+ Crore monthly e-way bills generated (~₹35+ Lakh Crore transaction volume).
+
+## Empirical Business Case Studies Summary
+
+1. **Auto MSME Manufacturer (Pune, Maharashtra):** Unlocked ₹18.4 Lakh in stranded input tax credit across interstate raw material procurements via automated GSTR-2B reconciliation, accelerating working capital turnover by 14 days.
+2. **B2B SaaS Cloud Exporter (Bengaluru, Karnataka):** Implemented zero-rated export procedures under Rule 96A using online Letter of Undertaking (LUT) filing, unlocking ₹42 Lakh in upfront operating cash flow previously delayed by 90-120 day refund cycles.
+3. **Cold-Chain Logistics Distributor (Delhi-NCR to UP):** Nullified a ₹9.2 Lakh RCM departmental demand with zero penalty by formalizing GTA rate segregation under 5% recipient RCM vs 12% forward charge with ITC.
+
+## Mathematical Formulas Reference
+
+### 1. Add GST (Exclusive to Inclusive)
+- `GST Amount = (Taxable Base Price × GST Rate) / 100`
+- `Gross Invoice Total = Taxable Base Price + GST Amount`
+- `Gross Invoice Total = Taxable Base Price × (1 + GST Rate / 100)`
+
+### 2. Remove GST (Inclusive to Exclusive / Reverse GST)
+- `Taxable Base Price = Gross Inclusive Amount × [100 / (100 + GST Rate)]`
+- `GST Deducted = Gross Inclusive Amount - Taxable Base Price`
+- `GST Deducted = Gross Inclusive Amount × [GST Rate / (100 + GST Rate)]`
+
+### 3. Dual GST Tax Split
+- **Intra-State Supply (Within same State/UT):**
+  - `CGST Rate = GST Rate / 2`
+  - `SGST/UTGST Rate = GST Rate / 2`
+  - `CGST Amount = GST Amount / 2`
+  - `SGST Amount = GST Amount / 2`
+- **Inter-State Supply (Across State Borders or International Imports):**
+  - `IGST Rate = GST Rate`
+  - `IGST Amount = GST Amount` (100% collected by Central Government)
+
+## Statutory Indian GST Slabs (FY 2026-27)
+
+- **0% (Exempt / Nil Rated):** Fresh vegetables, fresh fruits, unpasteurized milk, eggs, natural honey, curd, salt, unbranded flour, judicial stamp papers, printed books.
+- **3% (Concessional Precious Metals Slab):** Gold, silver, platinum bullion, rough diamonds, precious handcrafted jewelry articles.
+- **5% (Merit / Essential Rate):** Pre-packaged and labelled food grains, sugar, edible oils, life-saving medicines (insulin, diagnostic test kits), footwear under ₹1,000, readymade apparel under ₹1,000, economy air travel, GTA road freight.
+- **12% (Standard Lower Tier):** Commercial computers, laptops, business printers, agricultural implements, processed cheese, ghee, butter, fruit purees, apparel exceeding ₹1,000, hotel rooms (₹1,001 - ₹7,500/night).
+- **18% (Standard General Tier - Most Common):** IT software & consulting, SaaS, telecommunications, banking, insurance, commercial services, smartphones, electronics, industrial capital goods, hotel rooms (> ₹7,500/night).
+- **28% (Luxury & Demerit Goods):** Motor cars, SUVs, aerated beverages, tobacco, pan masala, betting, online gaming (full 28% on face value), subject to additional GST Compensation Cess (1% to 290%).
+
+## Official Statutory Portals
+- Official GST Portal: https://www.gst.gov.in
+- Central Board of Indirect Taxes and Customs (CBIC): https://cbic-gst.gov.in
+- GST Council of India: https://gstcouncil.gov.in/
+- Press Information Bureau (PIB): https://pib.gov.in
+- Official CBIC HSN/SAC Code Search: https://services.gst.gov.in/services/searchhsnsac
+- Online Taxpayer GSTIN Verification: https://services.gst.gov.in/services/searchtp
+
+## Optional Resources & Extended Context
+- [Complete Unified LLM Text Ingestion](https://gstcalculator.in/llms-full.txt): Single-file compilation of all pages, formulas, rate schedules, and compliance manuals.

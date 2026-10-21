@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc" />
+      <stop offset="100%" stop-color="#f1f5f9" />
+    </linearGradient>
+    <linearGradient id="primaryGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f766e" />
+      <stop offset="100%" stop-color="#14b8a6" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#3b82f6" />
+    </linearGradient>
+    <linearGradient id="purpleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-10%" width="110%" height="125%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.08" />
+    </filter>
+  </defs>
+
+  <!-- Background Canvas -->
+  <rect width="900" height="380" rx="16" fill="url(#bgGrad)" stroke="#e2e8f0" stroke-width="1.5" />
+
+  <!-- Diagram Title -->
+  <text x="450" y="42" text-anchor="middle" font-family="'Inter', sans-serif" font-size="20" font-weight="800" fill="#0f172a">
+    Indian Dual GST Calculation Architecture Flow
+  </text>
+  <text x="450" y="66" text-anchor="middle" font-family="'Inter', sans-serif" font-size="13" font-weight="500" fill="#64748b">
+    Step-by-step visual tax flow computed by the online GST calculater engine
+  </text>
+
+  <!-- Step 1: Base Amount -->
+  <g filter="url(#shadow)">
+    <rect x="40" y="110" width="200" height="180" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
+    <rect x="40" y="110" width="200" height="42" rx="12" fill="url(#primaryGrad)" />
+    <!-- Fix bottom corners of header -->
+    <rect x="40" y="140" width="200" height="12" fill="url(#primaryGrad)" />
+    <text x="140" y="137" text-anchor="middle" font-family="'Inter', sans-serif" font-size="14" font-weight="700" fill="#ffffff">1. Base Taxable Value</text>
+    
+    <text x="140" y="180" text-anchor="middle" font-family="'Inter', sans-serif" font-size="13" font-weight="600" fill="#475569">Pre-Tax Amount</text>
+    <text x="140" y="210" text-anchor="middle" font-family="'Inter', sans-serif" font-size="22" font-weight="800" fill="#0f766e">₹10,000</text>
+    <text x="140" y="245" text-anchor="middle" font-family="'Inter', sans-serif" font-size="11" font-weight="500" fill="#64748b">HSN / SAC Determined</text>
+    <text x="140" y="265" text-anchor="middle" font-family="'Inter', sans-serif" font-size="11" font-weight="600" fill="#2563eb">e.g. Standard Slab 18%</text>
+  </g>
+
+  <!-- Connecting Arrows -->
+  <path d="M 240 180 L 330 150" stroke="#0f766e" stroke-width="2.5" stroke-dasharray="4" fill="none" />
+  <polygon points="330,150 320,145 322,154" fill="#0f766e" />
+  
+  <path d="M 240 220 L 330 250" stroke="#2563eb" stroke-width="2.5" stroke-dasharray="4" fill="none" />
+  <polygon points="330,250 322,246 320,255" fill="#2563eb" />
+
+  <!-- Step 2: Route A - Intra-State (CGST + SGST) -->
+  <g filter="url(#shadow)">
+    <rect x="340" y="95" width="230" height="110" rx="10" fill="#ffffff" stroke="#99f6e4" stroke-width="1.5" />
+    <rect x="340" y="95" width="230" height="30" rx="10" fill="#f0fdfa" />
+    <rect x="340" y="115" width="230" height="10" fill="#f0fdfa" />
+    <text x="455" y="116" text-anchor="middle" font-family="'Inter', sans-serif" font-size="12" font-weight="700" fill="#0f766e">Intra-State Supply (Within State)</text>
+    <text x="455" y="145" text-anchor="middle" font-family="'Inter', sans-serif" font-size="13" font-weight="600" fill="#0f172a">CGST (9%): ₹900</text>
+    <text x="455" y="168" text-anchor="middle" font-family="'Inter', sans-serif" font-size="13" font-weight="600" fill="#0f172a">SGST / UTGST (9%): ₹900</text>
+    <text x="455" y="190" text-anchor="middle" font-family="'Inter', sans-serif" font-size="11" font-weight="700" fill="#0f766e">Total GST: ₹1,800</text>
+  </g>
+
+  <!-- Step 2: Route B - Inter-State (IGST) -->
+  <g filter="url(#shadow)">
+    <rect x="340" y="225" width="230" height="100" rx="10" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.5" />
+    <rect x="340" y="225" width="230" height="30" rx="10" fill="#eff6ff" />
+    <rect x="340" y="245" width="230" height="10" fill="#eff6ff" />
+    <text x="455" y="246" text-anchor="middle" font-family="'Inter', sans-serif" font-size="12" font-weight="700" fill="#1e40af">Inter-State Supply (Outside State)</text>
+    <text x="455" y="280" text-anchor="middle" font-family="'Inter', sans-serif" font-size="14" font-weight="700" fill="#0f172a">IGST (18%): ₹1,800</text>
+    <text x="455" y="304" text-anchor="middle" font-family="'Inter', sans-serif" font-size="11" font-weight="600" fill="#2563eb">Central CBIC Collection</text>
+  </g>
+
+  <!-- Connecting to Final Total -->
+  <path d="M 570 150 L 650 180" stroke="#0f766e" stroke-width="2.5" fill="none" />
+  <polygon points="650,180 640,175 642,184" fill="#0f766e" />
+
+  <path d="M 570 270 L 650 220" stroke="#2563eb" stroke-width="2.5" fill="none" />
+  <polygon points="650,220 642,216 640,225" fill="#2563eb" />
+
+  <!-- Step 3: Final Gross Total Invoice -->
+  <g filter="url(#shadow)">
+    <rect x="660" y="110" width="200" height="180" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
+    <rect x="660" y="110" width="200" height="42" rx="12" fill="url(#purpleGrad)" />
+    <rect x="660" y="140" width="200" height="12" fill="url(#purpleGrad)" />
+    <text x="760" y="137" text-anchor="middle" font-family="'Inter', sans-serif" font-size="14" font-weight="700" fill="#ffffff">3. Gross Invoice Total</text>
+    
+    <text x="760" y="175" text-anchor="middle" font-family="'Inter', sans-serif" font-size="12" font-weight="600" fill="#64748b">Final Payable Amount</text>
+    <text x="760" y="210" text-anchor="middle" font-family="'Inter', sans-serif" font-size="24" font-weight="800" fill="#7c3aed">₹11,800</text>
+    <text x="760" y="245" text-anchor="middle" font-family="'Inter', sans-serif" font-size="11" font-weight="500" fill="#475569">Base ₹10,000 + GST ₹1,800</text>
+    <text x="760" y="265" text-anchor="middle" font-family="'Inter', sans-serif" font-size="11" font-weight="700" fill="#16a34a">✓ Fully Audit-Ready</text>
+  </g>
+
+  <!-- Bottom Caption -->
+  <text x="450" y="358" text-anchor="middle" font-family="'Inter', sans-serif" font-size="11.5" font-weight="600" fill="#94a3b8">
+    Accurate mathematical breakdown powered by the online GST calculater engine
+  </text>
+</svg>

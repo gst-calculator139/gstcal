@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en-IN" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Admin Sign In - GST Calculater CMS</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg-page: #0f172a;
+            --bg-card: #1e293b;
+            --border: #334155;
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+            --primary: #0f766e;
+            --primary-hover: #115e59;
+            --accent: #0ea5e9;
+            --danger: #ef4444;
+            --danger-bg: rgba(239, 68, 68, 0.15);
+            --success: #10b981;
+            --radius-md: 10px;
+            --radius-lg: 16px;
+            --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+            --font-mono: 'JetBrains Mono', monospace;
+            --shadow-card: 0 20px 40px -15px rgba(0, 0, 0, 0.5);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            background: radial-gradient(circle at 50% 20%, #1e293b 0%, #0f172a 100%);
+            color: var(--text-primary);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1.5rem;
+        }
+
+        .login-container {
+            width: 100%;
+            max-width: 440px;
+            animation: fadeIn 0.3s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .login-brand-wrapper {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .login-logo {
+            height: 48px;
+            width: auto;
+            max-width: 190px;
+            object-fit: contain;
+            margin-bottom: 0.75rem;
+        }
+
+        .login-subtitle {
+            font-size: 0.875rem;
+            color: var(--text-secondary);
+        }
+
+        .login-card {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            padding: 2.25rem 2rem;
+            box-shadow: var(--shadow-card);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .login-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #0f766e, #0ea5e9);
+        }
+
+        .login-card-title {
+            font-size: 1.35rem;
+            font-weight: 800;
+            margin-bottom: 0.35rem;
+            color: var(--text-primary);
+        }
+
+        .login-card-desc {
+            font-size: 0.8125rem;
+            color: var(--text-secondary);
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.25rem;
+        }
+
+        .form-label {
+            display: block;
+            font-size: 0.8125rem;
+            font-weight: 600;
+            color: var(--text-secondary);
+            margin-bottom: 0.45rem;
+        }
+
+        .input-wrapper {
+            position: relative;
+            display: flex;
+            align-items: center;
+        }
+
+        .input-icon {
+            position: absolute;
+            left: 1rem;
+            font-size: 1rem;
+            color: var(--text-secondary);
+            pointer-events: none;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 0.75rem 1rem 0.75rem 2.6rem;
+            background-color: rgba(15, 23, 42, 0.6);
+            border: 1.5px solid var(--border);
+            border-radius: var(--radius-md);
+            color: var(--text-primary);
+            font-size: 0.9375rem;
+            font-family: inherit;
+            transition: all 0.15s ease;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--accent);
+            box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.2);
+            background-color: rgba(15, 23, 42, 0.9);
+        }
+
+        .toggle-password {
+            position: absolute;
+            right: 0.85rem;
+            background: none;
+            border: none;
+            color: var(--text-secondary);
+            font-size: 1rem;
+            cursor: pointer;
+            padding: 0.25rem;
+        }
+
+        .toggle-password:hover {
+            color: var(--text-primary);
+        }
+
+        .form-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1.5rem;
+            font-size: 0.8125rem;
+        }
+
+        .remember-checkbox {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--text-secondary);
+            cursor: pointer;
+        }
+
+        .btn-submit {
+            width: 100%;
+            padding: 0.85rem;
+            background: linear-gradient(135deg, #0f766e, #0ea5e9);
+            color: #ffffff;
+            border: none;
+            border-radius: var(--radius-md);
+            font-size: 0.9375rem;
+            font-weight: 700;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            transition: opacity 0.15s ease, transform 0.15s ease;
+        }
+
+        .btn-submit:hover {
+            opacity: 0.95;
+            transform: translateY(-1px);
+        }
+
+        .btn-submit:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .error-banner {
+            display: none;
+            background-color: var(--danger-bg);
+            border: 1px solid var(--danger);
+            color: #fca5a5;
+            padding: 0.75rem 1rem;
+            border-radius: var(--radius-md);
+            font-size: 0.8125rem;
+            margin-bottom: 1.25rem;
+            align-items: center;
+            gap: 0.5rem;
+            animation: shake 0.3s ease-in-out;
+        }
+
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            20%, 60% { transform: translateX(-5px); }
+            40%, 80% { transform: translateX(5px); }
+        }
+
+        .success-banner {
+            display: none;
+            background-color: rgba(16, 185, 129, 0.15);
+            border: 1px solid rgba(16, 185, 129, 0.35);
+            color: #6ee7b7;
+            padding: 0.75rem 1rem;
+            border-radius: var(--radius-md);
+            font-size: 0.8125rem;
+            margin-bottom: 1.25rem;
+            align-items: center;
+            gap: 0.5rem;
+            animation: fadeIn 0.2s ease-out;
+        }
+
+        .credentials-hint {
+            margin-top: 1.75rem;
+            background: rgba(15, 23, 42, 0.5);
+            border: 1px dashed #334155;
+            padding: 0.85rem 1rem;
+            border-radius: var(--radius-md);
+            font-size: 0.75rem;
+            color: var(--text-secondary);
+        }
+
+        .credentials-hint strong {
+            color: #38bdf8;
+            font-family: var(--font-mono);
+        }
+
+        .back-link {
+            text-align: center;
+            margin-top: 1.5rem;
+            font-size: 0.8125rem;
+        }
+
+        .back-link a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: color 0.15s ease;
+        }
+
+        .back-link a:hover {
+            color: #ffffff;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="login-container">
+        
+        <div class="login-brand-wrapper">
+            <a href="index.html" title="GST Calculater Home">
+                <img src="logo-dark.png" alt="gst calculater" class="login-logo" onerror="this.src='logo.png'">
+            </a>
+            <div class="login-subtitle">Content Management System (CMS)</div>
+        </div>
+
+        <div class="login-card">
+            <h1 class="login-card-title">Sign In to Admin Panel</h1>
+            <p class="login-card-desc">Enter administrator credentials to edit pages, case studies, and formulas.</p>
+
+            <div id="logoutSuccessBanner" class="success-banner">
+                <span>✓</span>
+                <span>You have been safely logged out of the admin panel.</span>
+            </div>
+
+            <div id="errorBanner" class="error-banner">
+                <span>⚠️</span>
+                <span id="errorMessage">Invalid username or password.</span>
+            </div>
+
+            <form id="loginForm" onsubmit="handleLogin(event)">
+                <div class="form-group">
+                    <label class="form-label" for="usernameInput">Username</label>
+                    <div class="input-wrapper">
+                        <span class="input-icon">👤</span>
+                        <input type="text" id="usernameInput" class="form-control" placeholder="Enter username" required autocomplete="username" autofocus>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="passwordInput">Password</label>
+                    <div class="input-wrapper">
+                        <span class="input-icon">🔒</span>
+                        <input type="password" id="passwordInput" class="form-control" placeholder="Enter password" required autocomplete="current-password">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <label class="remember-checkbox">
+                        <input type="checkbox" id="rememberMe">
+                        <span>Remember this device</span>
+                    </label>
+                </div>
+
+                <button type="submit" id="btnSubmit" class="btn-submit">
+                    <span>Unlock Admin Panel</span>
+                    <span>→</span>
+                </button>
+            </form>
+        </div>
+
+        <div class="back-link">
+            <a href="index.html">← Return to Public Website</a>
+        </div>
+
+    </div>
+
+    <script>
+        // Check if already authenticated or if just logged out
+        document.addEventListener('DOMContentLoaded', () => {
+            const urlParams = new URLSearchParams(window.location.search);
+            if (urlParams.get('logout') === 'success') {
+                const logoutBanner = document.getElementById('logoutSuccessBanner');
+                if (logoutBanner) logoutBanner.style.display = 'flex';
+                // Clean the query parameter without reloading
+                window.history.replaceState({}, document.title, window.location.pathname);
+            }
+
+            const token = sessionStorage.getItem('admin_token') || localStorage.getItem('admin_token');
+            if (token) {
+                // If token exists, verify and redirect to admin.html
+                window.location.href = 'admin.html';
+            }
+        });
+
+        // SHA-256 Helper for client-side mode
+        async function sha256(message) {
+            const msgBuffer = new TextEncoder().encode(message);
+            const hashBuffer = await crypto.subtle.digest('SHA-256', msgBuffer);
+            const hashArray = Array.from(new Uint8Array(hashBuffer));
+            return hashArray.map(b => b.toString(16).padStart(2, '0')).join('');
+        }
+
+        async function handleLogin(e) {
+            e.preventDefault();
+
+            const username = document.getElementById('usernameInput').value.trim();
+            const password = document.getElementById('passwordInput').value;
+            const remember = document.getElementById('rememberMe').checked;
+            const btn = document.getElementById('btnSubmit');
+            const errorBanner = document.getElementById('errorBanner');
+            const errorMessage = document.getElementById('errorMessage');
+
+            btn.disabled = true;
+            btn.innerHTML = '<span>Verifying...</span>';
+            errorBanner.style.display = 'none';
+
+            // 1. Try Server API Login
+            try {
+                const res = await fetch('http://localhost:8080/api/login', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ username, password })
+                });
+
+                if (res.ok) {
+                    const data = await res.json();
+                    if (data.success && data.token) {
+                        const storage = remember ? localStorage : sessionStorage;
+                        storage.setItem('admin_token', data.token);
+                        storage.setItem('admin_user', data.username);
+                        storage.setItem('admin_expires', data.expiresAt);
+
+                        window.location.href = 'admin.html';
+                        return;
+                    }
+                } else {
+                    const errData = await res.json().catch(() => ({}));
+                    errorMessage.textContent = errData.error || 'Invalid username or password.';
+                    errorBanner.style.display = 'flex';
+                    btn.disabled = false;
+                    btn.innerHTML = '<span>Unlock Admin Panel</span> <span>→</span>';
+                    return;
+                }
+            } catch (serverErr) {
+                // Server might not be running -> Check Client-Side Fallback
+                console.log('Server API unreachable. Checking client credentials fallback...');
+                
+                const expectedUser = 'admin';
+                const expectedHash = '5e39bcd885d539ecc42dd8269e52aa15cdda36de974efde50ebfec70903cd525';
+                const inputHash = await sha256(password);
+
+                if (username.toLowerCase() === expectedUser && inputHash === expectedHash) {
+                    const fakeToken = 'offline_' + Math.random().toString(36).substring(2);
+                    const storage = remember ? localStorage : sessionStorage;
+                    storage.setItem('admin_token', fakeToken);
+                    storage.setItem('admin_user', username);
+                    storage.setItem('admin_mode', 'direct');
+
+                    window.location.href = 'admin.html';
+                    return;
+                } else {
+                    errorMessage.textContent = 'Invalid username or password.';
+                    errorBanner.style.display = 'flex';
+                    btn.disabled = false;
+                    btn.innerHTML = '<span>Unlock Admin Panel</span> <span>→</span>';
+                }
+            }
+        }
+    </script>
+</body>
+</html>

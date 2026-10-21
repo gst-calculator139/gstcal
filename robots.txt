@@ -1,0 +1,72 @@
+# Robots.txt for Online GST Calculater India
+# https://gstcalculator.in
+
+# -------------------------------------------------------------
+# Global Crawler Directives (Search Engines & AI Agents)
+# -------------------------------------------------------------
+User-agent: *
+Allow: /
+Allow: /gst-rates.html
+Allow: /gst-formulas.html
+Allow: /hsn-sac-finder.html
+Allow: /gst-guide.html
+Allow: /blog.html
+Allow: /faq.html
+Allow: /llms.txt
+Allow: /llms-full.txt
+Allow: /gst-calculator-flow.svg
+Allow: /logo.png
+Allow: /logo-dark.png
+Allow: /style.css
+Allow: /app.js
+Disallow: /admin.html
+Disallow: /login.html
+Disallow: /server.ps1
+Disallow: /start-admin.bat
+Disallow: /admin-config.json
+Disallow: /backups/
+
+# -------------------------------------------------------------
+# Dedicated AI & LLM Search Agents (Allow full knowledge indexing)
+# -------------------------------------------------------------
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Diffbot
+Allow: /
+
+User-agent: FacebookBot
+Allow: /
+
+# -------------------------------------------------------------
+# Sitemaps & Machine-Readable LLM Knowledge Context
+# -------------------------------------------------------------
+Sitemap: https://gstcalculator.in/sitemap.xml
+
+# LLM Direct Knowledge Context files (llmstxt.org standard)
+# Context file: https://gstcalculator.in/llms.txt
+# Full context: https://gstcalculator.in/llms-full.txt

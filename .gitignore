@@ -1,0 +1,16 @@
+# Backups and temporary files
+backups/
+*.bak
+*.tmp
+*.log
+
+# Operating System files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# Editor directories
+.vscode/
+.idea/
