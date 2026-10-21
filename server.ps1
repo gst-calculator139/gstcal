@@ -178,7 +178,7 @@ function Update-SitemapXml() {
     <priority>$prio</priority>
     <image:image>
       <image:loc>https://gstcalculator.in/logo.png</image:loc>
-      <image:title>GST Calculater</image:title>
+      <image:title>GST Calculator</image:title>
     </image:image>
   </url>
 "@
@@ -249,7 +249,7 @@ function Get-FooterData() {
 function Generate-FooterHtml($data) {
     $about = $data.about
     $aboutLogo = if ($about.logo) { $about.logo } else { "logo-dark.png" }
-    $aboutLogoAlt = if ($about.logoAlt -and $about.logoAlt.ToLower().Contains("gst calculater")) { $about.logoAlt } else { "gst calculater" }
+    $aboutLogoAlt = if ($about.logoAlt -and $about.logoAlt.ToLower().Contains("gst calculator")) { $about.logoAlt } else { "gst calculator" }
     $col2 = $data.col2
     $col3 = $data.col3
     $col4 = $data.col4
@@ -301,7 +301,7 @@ function Generate-FooterHtml($data) {
             <div class="footer-grid">
                 
                 <div class="footer-col">
-                    <a href="index.html" style="display: inline-block; margin-bottom: 0.75rem; text-decoration: none;" title="GST Calculater Home">
+                    <a href="index.html" style="display: inline-block; margin-bottom: 0.75rem; text-decoration: none;" title="GST Calculator Home">
                         <img src="$aboutLogo" alt="$aboutLogoAlt" class="footer-logo" width="160" height="48" onerror="this.src='logo-dark.png'">
                     </a>
                     <h4>$($about.title)</h4>
@@ -747,8 +747,8 @@ while ($listener.IsListening) {
             }
 
             $title = $payload.title
-            $description = if ($payload.description) { $payload.description } else { "Explore $title on GST Calculater India." }
-            $h1 = if ($payload.h1) { $payload.h1 } else { "$title - GST Calculater" }
+            $description = if ($payload.description) { $payload.description } else { "Explore $title on GST Calculator India." }
+            $h1 = if ($payload.h1) { $payload.h1 } else { "$title - GST Calculator" }
             $bodyHtml = if ($payload.content) { $payload.content } else { "<p>Content for $title will appear here.</p>" }
 
             # Build new HTML from standard site template
@@ -760,10 +760,10 @@ while ($listener.IsListening) {
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     
-    <title>$title - GST Calculater</title>
-    <meta name="title" content="$title - GST Calculater">
+    <title>$title - GST Calculator</title>
+    <meta name="title" content="$title - GST Calculator">
     <meta name="description" content="$description">
-    <meta name="keywords" content="gst calculater, $(($slug -replace '\.html','' -replace '-',' '))">
+    <meta name="keywords" content="gst calculator, $(($slug -replace '\.html','' -replace '-',' '))">
     <meta name="author" content="Tax Editorial & Compliance Team">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://gstcalculator.in/$slug">
@@ -797,13 +797,13 @@ while ($listener.IsListening) {
     <header class="site-header">
         <div class="container">
             <nav class="navbar" aria-label="Main Navigation">
-                <a href="index.html" class="brand-wrapper" style="text-decoration: none;" title="Go to GST Calculater Home">
-                    <img src="logo.png" alt="gst calculater" class="site-logo logo-light" width="168" height="51">
-                    <img src="logo-dark.png" alt="gst calculater" class="site-logo logo-dark" width="168" height="51">
+                <a href="index.html" class="brand-wrapper" style="text-decoration: none;" title="Go to GST Calculator Home">
+                    <img src="logo.png" alt="gst calculator" class="site-logo logo-light" width="168" height="51">
+                    <img src="logo-dark.png" alt="gst calculator" class="site-logo logo-dark" width="168" height="51">
                 </a>
 
                 <ul class="nav-links">
-                    <li><a href="index.html">Calculater</a></li>
+                    <li><a href="index.html">Calculator</a></li>
                     <li><a href="gst-rates.html">Rate Slabs</a></li>
                     <li><a href="gst-formulas.html">Formulas</a></li>
                     <li><a href="hsn-sac-finder.html">HSN Finder</a></li>
@@ -813,7 +813,7 @@ while ($listener.IsListening) {
                 </ul>
 
                 <div class="nav-actions">
-                    <a href="index.html" class="btn-primary">Open Calculater</a>
+                    <a href="index.html" class="btn-primary">Open Calculator</a>
                 </div>
             </nav>
         </div>
@@ -826,7 +826,7 @@ while ($listener.IsListening) {
                     <div class="hero-badge">Verified Tax Knowledge</div>
                     <h1 class="hero-title">$h1</h1>
                     <p class="hero-description">
-                        <strong>GST calculater</strong> reference for $title. $description
+                        <strong>GST calculator</strong> reference for $title. $description
                     </p>
                 </header>
             </div>
@@ -842,10 +842,10 @@ while ($listener.IsListening) {
 
             <!-- Call to Action Banner -->
             <div class="consultation-banner">
-                <h3 class="consultation-title">Ensure 100% Tax Accuracy with our GST Calculater</h3>
+                <h3 class="consultation-title">Ensure 100% Tax Accuracy with our GST Calculator</h3>
                 <p class="consultation-subtitle">Calculate inclusive and exclusive prices with instant CBIC compliance.</p>
                 <div class="consultation-actions">
-                    <a href="index.html" class="btn-primary" style="background: #ffffff; color: #042f2e;">Use Online GST Calculater</a>
+                    <a href="index.html" class="btn-primary" style="background: #ffffff; color: #042f2e;">Use Online GST Calculator</a>
                     <a href="faq.html" class="btn-primary" style="background: rgba(255,255,255,0.2); color: #ffffff;">Browse FAQs →</a>
                 </div>
             </div>
@@ -858,9 +858,9 @@ while ($listener.IsListening) {
             <div class="footer-grid">
                 <div class="footer-col">
                     <a href="index.html" style="display: inline-block; margin-bottom: 0.75rem; text-decoration: none;">
-                        <img src="logo-dark.png" alt="gst calculater" class="footer-logo" width="160" height="48">
+                        <img src="logo-dark.png" alt="gst calculator" class="footer-logo" width="160" height="48">
                     </a>
-                    <h4>GST Calculater India</h4>
+                    <h4>GST Calculator India</h4>
                     <p style="margin-bottom: 1rem; color: #cbd5e1;">
                         Dedicated indirect tax calculation utility helping Indian businesses navigate GST with 100% mathematical accuracy.
                     </p>
@@ -868,7 +868,7 @@ while ($listener.IsListening) {
                 <div class="footer-col">
                     <h4>Separate Pages</h4>
                     <ul class="footer-links">
-                        <li><a href="index.html">Online GST Calculater</a></li>
+                        <li><a href="index.html">Online GST Calculator</a></li>
                         <li><a href="gst-rates.html">Rate Slabs (0%-28%)</a></li>
                         <li><a href="gst-formulas.html">Calculation Formulas</a></li>
                         <li><a href="hsn-sac-finder.html">HSN / SAC Code Finder</a></li>
@@ -884,7 +884,7 @@ while ($listener.IsListening) {
                 </div>
             </div>
             <div class="footer-bottom">
-                <div>&copy; 2026 GST Calculater India. All rights reserved.</div>
+                <div>&copy; 2026 GST Calculator India. All rights reserved.</div>
             </div>
         </div>
     </footer>
@@ -1024,7 +1024,7 @@ while ($listener.IsListening) {
                 title         = $payload.title
                 excerpt       = if ($payload.excerpt) { $payload.excerpt } else { "" }
                 category      = if ($payload.category) { $payload.category } else { "General" }
-                tags          = if ($payload.tags) { @($payload.tags) } else { @("gst calculater") }
+                tags          = if ($payload.tags) { @($payload.tags) } else { @("gst calculator") }
                 featuredImage = if ($payload.featuredImage) { $payload.featuredImage } else { "images/blog-itc-recovery.svg" }
                 author        = if ($payload.author) { $payload.author } else { "Indirect Tax Advisory Desk" }
                 date          = if ($payload.date) { $payload.date } else { (Get-Date).ToString("MMMM d, yyyy") }

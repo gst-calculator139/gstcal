@@ -8,7 +8,7 @@ A modern, high-performance, and audit-ready **Multi-Page Online GST Calculator P
 
 | Page | File | Key Features |
 | :--- | :--- | :--- |
-| **Main Calculater Hub** | `index.html` | Full interactive GST calculator, live formulas, Indian words converter, copy/print statements. |
+| **Main Calculator Hub** | `index.html` | Full interactive GST calculator, live formulas, Indian words converter, copy/print statements. |
 | **GST Rate Slabs** | `gst-rates.html` | In-depth breakdown of 0%, 3%, 5%, 12%, 18%, 28% slabs + interactive cross-slab impact matrix. |
 | **Calculation Formulas** | `gst-formulas.html` | Add GST (Exclusive), Remove GST (Inclusive), Intra-state (CGST+SGST) and Inter-state (IGST) math equations. |
 | **HSN & SAC Code Finder** | `hsn-sac-finder.html` | Searchable database of goods and commercial services with one-click rate application to the calculator. |
@@ -20,8 +20,8 @@ A modern, high-performance, and audit-ready **Multi-Page Online GST Calculator P
 
 ## 🎯 SEO, GEO, AIO, AEO & Google E-E-A-T Compliance
 
-- **Focus Keyword:** `"gst calculater"`
-  - Included across every separate page in **H1**, **H2**, **H3**, the **opening text of the first paragraph**, and image **alt attributes** (`alt="gst calculater"`).
+- **Focus Keyword:** `"gst calculator"`
+  - Included across every separate page in **H1**, **H2**, **H3**, the **opening text of the first paragraph**, and image **alt attributes** (`alt="gst calculator"`).
 - **Inter-Linking Structure:**
   - Robust network of internal navigation links between all 7 pages and anchor targets.
 - **External Authority Links:**
@@ -73,7 +73,7 @@ A full-featured CMS admin panel is built right into the platform to allow you to
 - 📊 **Dashboard Overview**: Real-time stats on active pages, word count, and SEO health.
 - 📑 **Page Manager**: View all pages, file sizes, last modified times, and quick edit links.
 - ✏️ **Visual & Section Editor**:
-  - Edit Page Title, Meta Description, Focus Keyword (`gst calculater`), and Canonical URLs.
+  - Edit Page Title, Meta Description, Focus Keyword (`gst calculator`), and Canonical URLs.
   - Edit Main `H1` Heading, Hero Subtitle, and Opening Paragraph (with live compliance validation).
   - Raw HTML Editor with instant live split-screen preview.
 - 📰 **Case Studies Manager**: Add, edit, or remove empirical business case studies on `blog.html`.

@@ -1,10 +1,10 @@
-# Online GST Calculater India
+# Online GST Calculator India
 
-> Online GST Calculater India (https://gstcalculator.in) is an enterprise-grade indirect tax calculation and compliance reference platform for Indian Goods and Services Tax (GST) under the oversight of the Central Board of Indirect Taxes and Customs (CBIC) and the GST Council of India (FY 2026-27).
+> Online GST Calculator India (https://gstcalculator.in) is an enterprise-grade indirect tax calculation and compliance reference platform for Indian Goods and Services Tax (GST) under the oversight of the Central Board of Indirect Taxes and Customs (CBIC) and the GST Council of India (FY 2026-27).
 
 ## Core Pages & Calculators
 
-- [Online GST Calculater](https://gstcalculator.in/): Primary interactive calculator to compute GST inclusive and exclusive prices with automatic CGST, SGST, and IGST breakdowns, live dynamic mathematical formulas, and Indian Rupee words converter.
+- [Online GST Calculator](https://gstcalculator.in/): Primary interactive calculator to compute GST inclusive and exclusive prices with automatic CGST, SGST, and IGST breakdowns, live dynamic mathematical formulas, and Indian Rupee words converter.
 - [GST Rate Slabs (2026-27)](https://gstcalculator.in/gst-rates.html): Comprehensive statutory guide covering 0%, 3%, 5%, 12%, 18%, and 28% tax slabs, compensation cess on luxury and demerit goods, and an interactive cross-slab impact matrix.
 - [GST Calculation Formulas](https://gstcalculator.in/gst-formulas.html): Step-by-step mathematical formulas to add GST (exclusive pricing), deduct GST from MRP (inclusive pricing), and calculate intra-state (CGST+SGST) vs inter-state (IGST) liabilities with algebraic proofs and worked invoice examples.
 - [HSN & SAC Code Finder](https://gstcalculator.in/hsn-sac-finder.html): Real-time searchable directory of physical commodity HSN codes and commercial SAC codes with rules for 4, 6, and 8-digit invoice requirements.

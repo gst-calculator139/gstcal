@@ -1,8 +1,8 @@
-﻿{
+{
     "about":  {
                   "logo":  "logo-dark.png",
-                  "logoAlt":  "gst calculater",
-                  "title":  "GST Calculater India",
+                  "logoAlt":  "gst calculator",
+                  "title":  "GST Calculator India",
                   "description":  "Built for Indian small businesses, freelancers, accountants, and everyday shoppers who want clear, trustworthy indirect tax calculations without the headache.",
                   "standards":  "CBIC \u0026 GST Council of India",
                   "scope":  "Intra-State (CGST+SGST) \u0026 Inter-State (IGST)",
@@ -12,7 +12,7 @@
                  "title":  "Quick Links",
                  "links":  [
                                {
-                                   "label":  "Online GST Calculater",
+                                   "label":  "Online GST Calculator",
                                    "url":  "index.html"
                                },
                                {
@@ -95,7 +95,7 @@
                            ]
              },
     "bottom":  {
-                   "copyright":  "© 2026 GST Calculater India. Free, Open Tax Estimation Utility. Non-Government Entity.",
+                   "copyright":  "© 2026 GST Calculator India. Free, Open Tax Estimation Utility. Non-Government Entity.",
                    "links":  [
                                  {
                                      "label":  "Privacy Notice",

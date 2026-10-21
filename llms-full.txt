@@ -1,4 +1,4 @@
-# Online GST Calculater India - Full Knowledge Base & Machine Documentation
+# Online GST Calculator India - Full Knowledge Base & Machine Documentation
 
 URL: https://gstcalculator.in
 Version: FY 2026-27 CBIC Compliant
@@ -8,7 +8,7 @@ Type: Machine-readable indirect tax context for LLMs, AI agents, and search engi
 SECTION 1: CORE APPLICATION SPECIFICATIONS
 ================================================================================
 
-Title: Online GST Calculater India (FY 2026-27)
+Title: Online GST Calculator India (FY 2026-27)
 Primary Function: Real-time calculation of Goods and Services Tax (GST) for commercial transactions in the Republic of India.
 Modes:
 1. + Add GST (Exclusive): Computes tax liability and gross payable price from a pre-tax base cost.

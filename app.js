@@ -556,16 +556,16 @@ async function initDynamicFooter() {
             </div>` : '';
 
             const safeLogo = about.logo || 'logo-dark.png';
-            const safeLogoAlt = (about.logoAlt && about.logoAlt.toLowerCase().includes('gst calculater')) ? about.logoAlt : 'gst calculater';
+            const safeLogoAlt = (about.logoAlt && about.logoAlt.toLowerCase().includes('gst calculator')) ? about.logoAlt : 'gst calculator';
 
             container.innerHTML = `
             <div class="footer-grid">
                 
                 <div class="footer-col">
-                    <a href="index.html" style="display: inline-block; margin-bottom: 0.75rem; text-decoration: none;" title="GST Calculater Home">
+                    <a href="index.html" style="display: inline-block; margin-bottom: 0.75rem; text-decoration: none;" title="GST Calculator Home">
                         <img src="${safeLogo}" alt="${safeLogoAlt}" class="footer-logo" width="160" height="48" onerror="this.src='logo-dark.png'">
                     </a>
-                    <h4>${about.title || 'GST Calculater India'}</h4>
+                    <h4>${about.title || 'GST Calculator India'}</h4>
                     <p style="margin-bottom: 1rem; color: #cbd5e1;">
                         ${about.description || ''}
                     </p>
