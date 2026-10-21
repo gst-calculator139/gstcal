@@ -349,7 +349,9 @@ if (printBtn) {
 
 // Dark/Light Theme Switcher
 const themeToggle = document.getElementById('themeToggle');
-if (themeToggle) {
+if (!themeToggle) {
+    document.documentElement.removeAttribute('data-theme');
+} else {
     const savedTheme = localStorage.getItem('gst_calculator_theme') || 'light';
     document.documentElement.setAttribute('data-theme', savedTheme);
     updateThemeIcon(savedTheme);

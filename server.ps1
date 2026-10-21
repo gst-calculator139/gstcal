@@ -813,7 +813,6 @@ while ($listener.IsListening) {
                 </ul>
 
                 <div class="nav-actions">
-                    <button id="themeToggle" class="theme-toggle-btn" aria-label="Toggle Dark Mode" title="Switch Theme">🌙</button>
                     <a href="index.html" class="btn-primary">Open Calculater</a>
                 </div>
             </nav>

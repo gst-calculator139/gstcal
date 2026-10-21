@@ -1151,7 +1151,6 @@
                 <span id="userBadge" class="badge badge-core" style="font-size: 0.8125rem; padding: 4px 10px;">👤 admin</span>
                 <button id="btnOpenPasswordModal" class="btn btn-secondary btn-sm" onclick="openPasswordModal()" title="Change Admin Password">🔐 Password</button>
                 <button id="btnLogout" class="btn btn-logout btn-sm" onclick="logoutAdmin(true)" title="Log out from Admin Panel">🚪 Log Out</button>
-                <button id="btnThemeToggle" class="btn-icon" title="Toggle Dark/Light Mode">🌙</button>
                 <button id="btnRebuildSitemap" class="btn btn-secondary btn-sm" title="Regenerate sitemap.xml">🔄 Sitemap</button>
                 <a href="index.html" target="_blank" class="btn btn-primary btn-sm">Site ↗</a>
             </div>
@@ -2528,6 +2527,7 @@
         // Theme Toggle
         function initTheme() {
             const btn = document.getElementById('btnThemeToggle');
+            if (!btn) return;
             const savedTheme = localStorage.getItem('admin_theme') || 'light';
             document.documentElement.setAttribute('data-theme', savedTheme);
             btn.textContent = savedTheme === 'dark' ? '☀️' : '🌙';
