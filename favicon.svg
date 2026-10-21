@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <linearGradient id="swooshGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#003c7e"/>
+      <stop offset="25%" stop-color="#0284c7"/>
+      <stop offset="55%" stop-color="#16a34a"/>
+      <stop offset="100%" stop-color="#22c55e"/>
+    </linearGradient>
+    <linearGradient id="calcGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#004899"/>
+      <stop offset="100%" stop-color="#002d62"/>
+    </linearGradient>
+    <linearGradient id="btnGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="equalsGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#16a34a"/>
+    </linearGradient>
+    <filter id="softShadow" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#0f172a" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#softShadow)">
+    <!-- Base Curved Swoosh wrapping from left under calculator -->
+    <path d="M 58 322 C 38 386 86 430 188 436 C 286 442 368 392 426 312 C 438 296 422 284 410 298 C 362 358 290 398 206 394 C 122 390 76 354 88 306 C 94 282 108 260 128 240 C 136 232 126 220 116 228 C 90 252 66 284 58 322 Z" fill="url(#swooshGrad)"/>
+
+    <!-- Green Swoosh Arrow Arc & Head -->
+    <path d="M 172 428 C 280 430 372 376 438 278 C 452 258 468 226 480 190 L 442 206 L 496 112 L 498 220 L 464 204 C 452 238 436 268 420 292 C 360 380 274 424 172 428 Z" fill="url(#swooshGrad)"/>
+
+    <!-- Calculator Body (slightly angled perspective) -->
+    <g transform="rotate(-6 230 250)">
+      <!-- Outer Shell -->
+      <rect x="96" y="70" width="268" height="344" rx="36" fill="url(#calcGrad)" stroke="#ffffff" stroke-width="4"/>
+
+      <!-- LCD Screen -->
+      <rect x="124" y="98" width="212" height="78" rx="14" fill="#ffffff"/>
+      <!-- % Symbol in screen -->
+      <text x="306" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="52" font-weight="900" fill="#003c7e" text-anchor="end">%</text>
+
+      <!-- Keypad Buttons - Row 1 -->
+      <rect x="124" y="200" width="56" height="42" rx="10" fill="url(#btnGrad)"/>
+      <rect x="194" y="200" width="56" height="42" rx="10" fill="url(#btnGrad)"/>
+      <rect x="264" y="200" width="72" height="42" rx="10" fill="url(#btnGrad)"/>
+
+      <!-- Keypad Buttons - Row 2 -->
+      <rect x="124" y="258" width="56" height="42" rx="10" fill="url(#btnGrad)"/>
+      <rect x="194" y="258" width="56" height="42" rx="10" fill="url(#btnGrad)"/>
+
+      <!-- Keypad Buttons - Row 3 -->
+      <rect x="124" y="316" width="56" height="42" rx="10" fill="url(#btnGrad)"/>
+      <rect x="194" y="316" width="56" height="42" rx="10" fill="url(#btnGrad)"/>
+
+      <!-- Equals Button (Tall Green Button) -->
+      <rect x="264" y="258" width="72" height="100" rx="12" fill="url(#equalsGrad)"/>
+      <!-- Equals Bars -->
+      <rect x="282" y="296" width="36" height="8" rx="4" fill="#ffffff"/>
+      <rect x="282" y="316" width="36" height="8" rx="4" fill="#ffffff"/>
+    </g>
+  </g>
+</svg>

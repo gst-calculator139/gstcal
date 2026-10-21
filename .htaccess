@@ -1,3 +1,6 @@
+# MIME type for web manifest
+AddType application/manifest+json .webmanifest
+
 # GST Calculator India - Production Cache & Header Configuration
 <IfModule mod_headers.c>
     # Do not cache HTML documents so new releases and script versions load immediately
