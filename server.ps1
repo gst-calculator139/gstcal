@@ -814,6 +814,11 @@ while ($listener.IsListening) {
 
                 <div class="nav-actions">
                     <a href="index.html" class="btn-primary">Open Calculator</a>
+                    <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle Navigation Menu" aria-expanded="false" title="Menu">
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                    </button>
                 </div>
             </nav>
         </div>

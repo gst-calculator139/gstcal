@@ -610,10 +610,95 @@ async function initDynamicFooter() {
     }
 }
 
+// Mobile Navigation Toggle
+function initMobileMenu() {
+    const navbar = document.querySelector('.navbar');
+    const navLinks = document.querySelector('.nav-links');
+    if (!navbar || !navLinks) return;
+
+    // Ensure toggle button exists in DOM
+    let toggleBtn = document.getElementById('mobileMenuToggle');
+    if (!toggleBtn) {
+        let navActions = navbar.querySelector('.nav-actions');
+        if (!navActions) {
+            navActions = document.createElement('div');
+            navActions.className = 'nav-actions';
+            navbar.appendChild(navActions);
+        }
+        toggleBtn = document.createElement('button');
+        toggleBtn.className = 'mobile-menu-toggle';
+        toggleBtn.id = 'mobileMenuToggle';
+        toggleBtn.setAttribute('aria-label', 'Toggle Navigation Menu');
+        toggleBtn.setAttribute('aria-expanded', 'false');
+        toggleBtn.setAttribute('title', 'Menu');
+        toggleBtn.innerHTML = '<span class="bar"></span><span class="bar"></span><span class="bar"></span>';
+        navActions.appendChild(toggleBtn);
+    }
+
+    // Ensure backdrop exists
+    let backdrop = document.querySelector('.mobile-nav-backdrop');
+    if (!backdrop) {
+        backdrop = document.createElement('div');
+        backdrop.className = 'mobile-nav-backdrop';
+        document.body.appendChild(backdrop);
+    }
+
+    function openMenu() {
+        toggleBtn.classList.add('active');
+        toggleBtn.setAttribute('aria-expanded', 'true');
+        navLinks.classList.add('active');
+        backdrop.classList.add('active');
+        document.body.classList.add('nav-open');
+    }
+
+    function closeMenu() {
+        toggleBtn.classList.remove('active');
+        toggleBtn.setAttribute('aria-expanded', 'false');
+        navLinks.classList.remove('active');
+        backdrop.classList.remove('active');
+        document.body.classList.remove('nav-open');
+    }
+
+    if (toggleBtn.dataset.bound !== 'true') {
+        toggleBtn.dataset.bound = 'true';
+        toggleBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            if (navLinks.classList.contains('active')) {
+                closeMenu();
+            } else {
+                openMenu();
+            }
+        });
+
+        backdrop.addEventListener('click', closeMenu);
+
+        navLinks.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', closeMenu);
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && navLinks.classList.contains('active')) {
+                closeMenu();
+            }
+        });
+
+        window.addEventListener('resize', () => {
+            if (window.innerWidth > 992 && navLinks.classList.contains('active')) {
+                closeMenu();
+            }
+        });
+    }
+}
+
 // Initialize on Load
 document.addEventListener('DOMContentLoaded', () => {
+    initMobileMenu();
     checkUrlParams();
     if (hsnResultsContainer) renderHsnList(HSN_DATABASE);
     recalculate();
     initDynamicFooter();
 });
+
+if (document.readyState !== 'loading') {
+    initMobileMenu();
+}
