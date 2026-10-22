@@ -1,4 +1,4 @@
-<#
+﻿<#
     GST Calculator India - Authenticated Local Admin Server & REST API
     Runs on native Windows PowerShell without external dependencies.
     Provides secure session-based authentication to edit, update, delete, and create pages.
@@ -784,7 +784,7 @@ while ($listener.IsListening) {
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
     
     <!-- CSS Stylesheet -->
-    <link rel="stylesheet" href="style.css?v=3.2">
+    <link rel="stylesheet" href="style.css?v=3.3">
 </head>
 <body>
 
@@ -904,7 +904,7 @@ while ($listener.IsListening) {
         </div>
     </footer>
 
-    <script src="app.js?v=3.2"></script>
+    <script src="app.js?v=3.3"></script>
 </body>
 </html>
 "@

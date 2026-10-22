@@ -2339,3 +2339,260 @@ body.nav-open {
     gap: 0.75rem;
     flex-wrap: wrap;
 }
+
+/* ==========================================================================
+   HOMEPAGE COMPREHENSIVE GST GUIDE & EDUCATIONAL HUB
+   ========================================================================== */
+.home-guide-section {
+    margin-bottom: 4rem;
+}
+
+.home-guide-header {
+    text-align: center;
+    max-width: 880px;
+    margin: 0 auto 2.5rem;
+}
+
+.home-guide-header h2 {
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--text-primary);
+    line-height: 1.25;
+    letter-spacing: -0.02em;
+    margin-bottom: 1rem;
+}
+
+.home-guide-header p.lead {
+    font-size: 1.05rem;
+    color: var(--text-secondary);
+    line-height: 1.65;
+}
+
+.home-guide-header p.lead a {
+    color: var(--primary);
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+.guide-card-block {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: 2.25rem;
+    margin-bottom: 2rem;
+    box-shadow: var(--shadow-sm);
+}
+
+@media (max-width: 768px) {
+    .guide-card-block {
+        padding: 1.5rem;
+    }
+}
+
+.guide-card-block h3 {
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: var(--text-primary);
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.guide-card-block p {
+    color: var(--text-secondary);
+    line-height: 1.65;
+    margin-bottom: 1rem;
+    font-size: 1rem;
+}
+
+.formula-grid-comparison {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+@media (max-width: 840px) {
+    .formula-grid-comparison {
+        grid-template-columns: 1fr;
+    }
+}
+
+.formula-col-card {
+    background: var(--bg-surface-alt);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.formula-col-card h4 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 0.5rem;
+}
+
+.formula-equation-box {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-left: 4px solid var(--primary);
+    border-radius: var(--radius-md);
+    padding: 1rem 1.25rem;
+    margin: 1rem 0;
+    font-family: 'JetBrains Mono', 'Consolas', monospace;
+    font-size: 0.92rem;
+    line-height: 1.8;
+    color: var(--text-primary);
+}
+
+.formula-example-box {
+    background: #f0fdf4;
+    border: 1px solid #bbf7d0;
+    border-radius: var(--radius-md);
+    padding: 1rem 1.25rem;
+    font-size: 0.9rem;
+    color: #14532d;
+    margin-top: auto;
+    line-height: 1.6;
+}
+
+[data-theme="dark"] .formula-example-box {
+    background: rgba(22, 101, 52, 0.2);
+    border-color: rgba(74, 222, 128, 0.3);
+    color: #86efac;
+}
+
+.types-gst-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.25rem;
+    margin-top: 1.5rem;
+}
+
+@media (max-width: 860px) {
+    .types-gst-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.type-gst-card {
+    background: var(--bg-surface-alt);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    padding: 1.5rem;
+    position: relative;
+}
+
+.type-gst-badge {
+    display: inline-block;
+    padding: 0.25rem 0.65rem;
+    border-radius: var(--radius-full);
+    font-size: 0.75rem;
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+}
+
+.badge-cgst { background: #e0f2fe; color: #0369a1; }
+.badge-sgst { background: #fef3c7; color: #b45309; }
+.badge-igst { background: #ede9fe; color: #6d28d9; }
+
+[data-theme="dark"] .badge-cgst { background: rgba(3, 105, 161, 0.25); color: #7dd3fc; }
+[data-theme="dark"] .badge-sgst { background: rgba(180, 83, 9, 0.25); color: #fde047; }
+[data-theme="dark"] .badge-igst { background: rgba(109, 40, 217, 0.25); color: #c4b5fd; }
+
+.need-calc-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.25rem;
+    margin-top: 1.5rem;
+}
+
+.need-calc-card {
+    background: var(--bg-surface-alt);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    padding: 1.25rem 1.5rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.need-calc-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-sm);
+}
+
+.need-calc-card h4 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.audience-role-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.audience-role-card {
+    background: var(--bg-surface-alt);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    padding: 1rem 1.25rem;
+    display: flex;
+    gap: 0.75rem;
+    align-items: flex-start;
+    transition: transform 0.2s ease;
+}
+
+.audience-role-card:hover {
+    transform: translateY(-2px);
+}
+
+.audience-role-icon {
+    font-size: 1.5rem;
+    line-height: 1;
+    flex-shrink: 0;
+}
+
+.audience-role-content strong {
+    display: block;
+    color: var(--text-primary);
+    font-size: 0.95rem;
+    margin-bottom: 0.25rem;
+}
+
+.audience-role-content p {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    margin: 0;
+    line-height: 1.45;
+}
+
+.statutory-disclaimer-box {
+    background: #fffbeb;
+    border: 1px solid #fde68a;
+    border-left: 4px solid #f59e0b;
+    border-radius: var(--radius-md);
+    padding: 1.25rem 1.5rem;
+    margin-top: 1.5rem;
+    color: #92400e;
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+[data-theme="dark"] .statutory-disclaimer-box {
+    background: rgba(146, 64, 14, 0.2);
+    border-color: rgba(251, 191, 36, 0.3);
+    border-left-color: #f59e0b;
+    color: #fde68a;
+}
+

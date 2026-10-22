@@ -453,20 +453,25 @@ if (hsnSearchInput) {
 }
 
 // FAQ Accordion Logic
-document.querySelectorAll('.faq-question').forEach(button => {
-    button.addEventListener('click', () => {
-        const faqItem = button.parentElement;
-        const isActive = faqItem.classList.contains('active');
-        
-        document.querySelectorAll('.faq-item').forEach(item => {
-            item.classList.remove('active');
-        });
+function initFaqAccordion() {
+    document.querySelectorAll('.faq-question').forEach(button => {
+        if (button.dataset.faqInitialized) return;
+        button.dataset.faqInitialized = 'true';
+        button.addEventListener('click', () => {
+            const faqItem = button.parentElement;
+            const isActive = faqItem.classList.contains('active');
+            
+            document.querySelectorAll('.faq-item').forEach(item => {
+                item.classList.remove('active');
+            });
 
-        if (!isActive) {
-            faqItem.classList.add('active');
-        }
+            if (!isActive) {
+                faqItem.classList.add('active');
+            }
+        });
     });
-});
+}
+initFaqAccordion();
 
 // URL Query Param Support (e.g. index.html?rate=12)
 function checkUrlParams() {
@@ -693,6 +698,7 @@ function initMobileMenu() {
 // Initialize on Load
 document.addEventListener('DOMContentLoaded', () => {
     initMobileMenu();
+    initFaqAccordion();
     checkUrlParams();
     if (hsnResultsContainer) renderHsnList(HSN_DATABASE);
     recalculate();
@@ -701,4 +707,5 @@ document.addEventListener('DOMContentLoaded', () => {
 
 if (document.readyState !== 'loading') {
     initMobileMenu();
+    initFaqAccordion();
 }
