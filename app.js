@@ -678,17 +678,7 @@ function initMobileMenu() {
         backdrop.addEventListener('click', closeMenu);
 
         navLinks.querySelectorAll('a').forEach(link => {
-            if (link.classList.contains('dropdown-trigger')) {
-                link.addEventListener('click', (e) => {
-                    if (window.innerWidth <= 1024) {
-                        e.preventDefault();
-                        const parent = link.closest('.nav-dropdown');
-                        if (parent) parent.classList.toggle('open');
-                    }
-                });
-            } else {
-                link.addEventListener('click', closeMenu);
-            }
+            link.addEventListener('click', closeMenu);
         });
 
         document.addEventListener('keydown', (e) => {
