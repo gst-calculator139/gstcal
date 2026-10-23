@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="50%" stop-color="#1e1b4b" />
+      <stop offset="100%" stop-color="#042f2e" />
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.98" />
+    </linearGradient>
+    <linearGradient id="tealGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f766e" />
+      <stop offset="100%" stop-color="#14b8a6" />
+    </linearGradient>
+    <linearGradient id="amberGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d97706" />
+      <stop offset="100%" stop-color="#fbbf24" />
+    </linearGradient>
+    <linearGradient id="blueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000000" flood-opacity="0.5" />
+    </filter>
+  </defs>
+
+  <!-- Background Canvas -->
+  <rect width="800" height="450" fill="url(#bgGrad)" />
+
+  <!-- Ambient Glows -->
+  <circle cx="680" cy="120" r="180" fill="#0f766e" fill-opacity="0.15" />
+  <circle cx="120" cy="360" r="140" fill="#2563eb" fill-opacity="0.12" />
+
+  <!-- Grid Accent Lines -->
+  <path d="M 50 0 L 50 450 M 150 0 L 150 450 M 250 0 L 250 450 M 350 0 L 350 450 M 450 0 L 450 450 M 550 0 L 550 450 M 650 0 L 650 450 M 750 0 L 750 450" stroke="#334155" stroke-width="0.5" stroke-opacity="0.3" stroke-dasharray="4 8" />
+
+  <!-- Left Main Card -->
+  <g filter="url(#shadow)">
+    <rect x="50" y="55" width="410" height="340" rx="16" fill="url(#cardGrad)" stroke="#334155" stroke-width="1.5" />
+    
+    <!-- Category Badge -->
+    <rect x="75" y="80" width="165" height="26" rx="13" fill="#0f766e" fill-opacity="0.3" stroke="#14b8a6" stroke-width="1" />
+    <text x="157" y="97" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#2dd4bf" text-anchor="middle" letter-spacing="1">DIRECT TAX &amp; TDS</text>
+
+    <!-- Reading Time -->
+    <text x="430" y="97" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" fill="#94a3b8" text-anchor="end">⏱ 10 MIN READ</text>
+
+    <!-- Card Headline -->
+    <text x="75" y="145" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="800" fill="#f8fafc">TDS Rate Chart 2026-27</text>
+    <text x="75" y="175" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700" fill="#14b8a6">Comprehensive Guide for FY 2026-27</text>
+
+    <text x="75" y="210" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="400" fill="#cbd5e1">Section 194C, 194J, 194I, 194Q &amp; 206AB</text>
+
+    <!-- Mini Table in Card -->
+    <g transform="translate(75, 230)">
+      <rect width="360" height="135" rx="10" fill="#0b1120" stroke="#1e293b" />
+      <rect width="360" height="32" rx="10" fill="#1e293b" />
+      <rect y="22" width="360" height="10" fill="#1e293b" />
+      <text x="15" y="21" font-family="-apple-system, sans-serif" font-size="11" font-weight="700" fill="#94a3b8">SECTION</text>
+      <text x="140" y="21" font-family="-apple-system, sans-serif" font-size="11" font-weight="700" fill="#94a3b8">PAYMENT NATURE</text>
+      <text x="345" y="21" font-family="-apple-system, sans-serif" font-size="11" font-weight="700" fill="#94a3b8" text-anchor="end">RATE</text>
+
+      <text x="15" y="55" font-family="monospace" font-size="11" font-weight="700" fill="#38bdf8">Sec 194C</text>
+      <text x="140" y="55" font-family="-apple-system, sans-serif" font-size="11" fill="#cbd5e1">Contractor (Indiv / Co)</text>
+      <text x="345" y="55" font-family="monospace" font-size="11" font-weight="700" fill="#2dd4bf" text-anchor="end">1% / 2%</text>
+
+      <text x="15" y="85" font-family="monospace" font-size="11" font-weight="700" fill="#38bdf8">Sec 194J</text>
+      <text x="140" y="85" font-family="-apple-system, sans-serif" font-size="11" fill="#cbd5e1">Professional / Tech Fees</text>
+      <text x="345" y="85" font-family="monospace" font-size="11" font-weight="700" fill="#2dd4bf" text-anchor="end">2% / 10%</text>
+
+      <text x="15" y="115" font-family="monospace" font-size="11" font-weight="700" fill="#38bdf8">Sec 194Q</text>
+      <text x="140" y="115" font-family="-apple-system, sans-serif" font-size="11" fill="#cbd5e1">Purchase of Goods (&gt;50L)</text>
+      <text x="345" y="115" font-family="monospace" font-size="11" font-weight="700" fill="#fbbf24" text-anchor="end">0.1%</text>
+    </g>
+  </g>
+
+  <!-- Right Visual Graphics: Chart & Compliance Shield -->
+  <g transform="translate(490, 75)" filter="url(#shadow)">
+    <!-- Shield / Badge Backing -->
+    <rect width="260" height="300" rx="20" fill="url(#cardGrad)" stroke="#334155" stroke-width="1.5" />
+    
+    <!-- Central Circular Seal -->
+    <circle cx="130" cy="110" r="60" fill="url(#tealGrad)" />
+    <circle cx="130" cy="110" r="52" fill="#0f172a" stroke="#2dd4bf" stroke-width="2" />
+    <text x="130" y="105" font-family="-apple-system, sans-serif" font-size="18" font-weight="900" fill="#ffffff" text-anchor="middle">TDS</text>
+    <text x="130" y="125" font-family="-apple-system, sans-serif" font-size="11" font-weight="700" fill="#2dd4bf" text-anchor="middle">2026-27</text>
+
+    <!-- Stat Pills -->
+    <rect x="25" y="190" width="210" height="38" rx="8" fill="#1e293b" stroke="#334155" />
+    <text x="40" y="214" font-family="-apple-system, sans-serif" font-size="12" font-weight="600" fill="#cbd5e1">TRACES Verification</text>
+    <text x="215" y="214" font-family="-apple-system, sans-serif" font-size="13" font-weight="700" fill="#2dd4bf" text-anchor="end">✓ Active</text>
+
+    <rect x="25" y="238" width="210" height="38" rx="8" fill="#1e293b" stroke="#334155" />
+    <text x="40" y="262" font-family="-apple-system, sans-serif" font-size="12" font-weight="600" fill="#cbd5e1">Non-PAN Penalty Rate</text>
+    <text x="215" y="262" font-family="-apple-system, sans-serif" font-size="13" font-weight="700" fill="#f87171" text-anchor="end">20% Max</text>
+  </g>
+</svg>

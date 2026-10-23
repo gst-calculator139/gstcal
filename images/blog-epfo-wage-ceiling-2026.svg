@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09182b" />
+      <stop offset="50%" stop-color="#0f2b48" />
+      <stop offset="100%" stop-color="#021c17" />
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.98" />
+    </linearGradient>
+    <linearGradient id="epfoGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <linearGradient id="hikeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#16a34a" />
+      <stop offset="100%" stop-color="#4ade80" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000000" flood-opacity="0.5" />
+    </filter>
+  </defs>
+
+  <!-- Background Canvas -->
+  <rect width="800" height="450" fill="url(#bgGrad)" />
+
+  <!-- Ambient Glows -->
+  <circle cx="660" cy="140" r="190" fill="#0284c7" fill-opacity="0.15" />
+  <circle cx="140" cy="350" r="150" fill="#16a34a" fill-opacity="0.12" />
+
+  <!-- Grid Accent Lines -->
+  <path d="M 50 0 L 50 450 M 150 0 L 150 450 M 250 0 L 250 450 M 350 0 L 350 450 M 450 0 L 450 450 M 550 0 L 550 450 M 650 0 L 650 450 M 750 0 L 750 450" stroke="#334155" stroke-width="0.5" stroke-opacity="0.3" stroke-dasharray="4 8" />
+
+  <!-- Left Main Card -->
+  <g filter="url(#shadow)">
+    <rect x="50" y="55" width="410" height="340" rx="16" fill="url(#cardGrad)" stroke="#334155" stroke-width="1.5" />
+    
+    <!-- Category Badge -->
+    <rect x="75" y="80" width="165" height="26" rx="13" fill="#0284c7" fill-opacity="0.3" stroke="#38bdf8" stroke-width="1" />
+    <text x="157" y="97" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#7dd3fc" text-anchor="middle" letter-spacing="1">PAYROLL &amp; EPFO</text>
+
+    <!-- Reading Time -->
+    <text x="430" y="97" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" fill="#94a3b8" text-anchor="end">⏱ 8 MIN READ</text>
+
+    <!-- Card Headline -->
+    <text x="75" y="145" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="800" fill="#f8fafc">EPFO New Rules 2026</text>
+    <text x="75" y="175" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="700" fill="#4ade80">Wage Ceiling Hiked to ₹25,000</text>
+
+    <text x="75" y="210" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="400" fill="#cbd5e1">Shift from Old ₹15,000 Threshold to ₹25,000</text>
+
+    <!-- Visual Comparison Cards inside -->
+    <g transform="translate(75, 230)">
+      <!-- Old Limit Box -->
+      <rect width="165" height="135" rx="10" fill="#0b1120" stroke="#334155" />
+      <text x="20" y="30" font-family="-apple-system, sans-serif" font-size="11" font-weight="700" fill="#94a3b8">OLD STATUTORY CAP</text>
+      <text x="20" y="65" font-family="-apple-system, sans-serif" font-size="22" font-weight="800" fill="#94a3b8">₹15,000</text>
+      <text x="20" y="95" font-family="-apple-system, sans-serif" font-size="11" fill="#64748b">Fixed since 2014</text>
+      <text x="20" y="115" font-family="-apple-system, sans-serif" font-size="11" fill="#ef4444">Monthly EPF: ₹1,800</text>
+
+      <!-- New Limit Box -->
+      <rect x="180" width="180" height="135" rx="10" fill="#064e3b" fill-opacity="0.35" stroke="#10b981" />
+      <text x="200" y="30" font-family="-apple-system, sans-serif" font-size="11" font-weight="700" fill="#6ee7b7">NEW REVISED CAP 2026</text>
+      <text x="200" y="65" font-family="-apple-system, sans-serif" font-size="24" font-weight="900" fill="#34d399">₹25,000</text>
+      <text x="200" y="95" font-family="-apple-system, sans-serif" font-size="11" fill="#a7f3d0">+66.7% Coverage Boost</text>
+      <text x="200" y="115" font-family="-apple-system, sans-serif" font-size="11" font-weight="700" fill="#34d399">Monthly EPF: ₹3,000</text>
+    </g>
+  </g>
+
+  <!-- Right Visual Graphics: Impact Badges -->
+  <g transform="translate(490, 75)" filter="url(#shadow)">
+    <rect width="260" height="300" rx="20" fill="url(#cardGrad)" stroke="#334155" stroke-width="1.5" />
+    
+    <!-- Central Icon / Growth Arrow -->
+    <circle cx="130" cy="95" r="50" fill="url(#epfoGrad)" />
+    <path d="M 130 120 L 130 75 M 112 92 L 130 72 L 148 92" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <text x="130" y="165" font-family="-apple-system, sans-serif" font-size="13" font-weight="700" fill="#f8fafc" text-anchor="middle">Retirement Corpus +</text>
+
+    <!-- Key Benefit Chips -->
+    <rect x="25" y="195" width="210" height="38" rx="8" fill="#1e293b" stroke="#334155" />
+    <text x="40" y="219" font-family="-apple-system, sans-serif" font-size="12" font-weight="600" fill="#cbd5e1">EDLI Life Insurance</text>
+    <text x="215" y="219" font-family="-apple-system, sans-serif" font-size="13" font-weight="700" fill="#38bdf8" text-anchor="end">Up to ₹7L+</text>
+
+    <rect x="25" y="242" width="210" height="38" rx="8" fill="#1e293b" stroke="#334155" />
+    <text x="40" y="266" font-family="-apple-system, sans-serif" font-size="12" font-weight="600" fill="#cbd5e1">Pension (EPS) Cap</text>
+    <text x="215" y="266" font-family="-apple-system, sans-serif" font-size="13" font-weight="700" fill="#4ade80" text-anchor="end">8.33% Share</text>
+  </g>
+</svg>

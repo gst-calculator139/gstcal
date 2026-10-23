@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en-IN" dir="ltr">
 <head>
     <meta charset="UTF-8">
@@ -131,7 +131,18 @@
                     <li><a href="gst-formulas.html">Formulas</a></li>
                     <li><a href="hsn-sac-finder.html">HSN Finder</a></li>
                     <li><a href="gst-guide.html">GST Guide</a></li>
-                    <li><a href="blog.html" style="color: var(--primary); font-weight: 700;">Blog &amp; Stats</a></li>
+                    <li class="nav-dropdown">
+                        <a href="blog.html" class="dropdown-trigger active" aria-haspopup="true" aria-expanded="false" style="color: var(--primary); font-weight: 700;">
+                            Blog <span class="dropdown-arrow">▾</span>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a href="tds-rate-chart-2026-27.html">TDS Rate Chart 2026-27 (FY 2026-27)</a></li>
+                            <li><a href="epfo-new-rules-2026-epf-wage-ceiling-hiked-to-rs-25000.html">EPFO New Rules 2026: EPF Wage Ceiling Hiked to Rs 25000</a></li>
+                            <li><a href="tds-mismatch-capital-gains-error-wrong-forms-income-tax-act.html">TDS Mismatch, Capital gains Error &amp; Wrong Forms: 3 Risks Under Income Tax Act 2025</a></li>
+                            <li class="dropdown-divider"></li>
+                            <li><a href="blog.html" class="dropdown-view-all">View All Blog Articles &amp; Case Studies →</a></li>
+                        </ul>
+                    </li>
                     <li><a href="faq.html">FAQs</a></li>
                 </ul>
 
@@ -207,6 +218,9 @@
                 </div>
                 <ul class="quick-toc-list">
                     <li><a href="#featuredArticles">→ Published Research &amp; Articles</a></li>
+                    <li><a href="tds-rate-chart-2026-27.html">🔥 TDS Rate Chart 2026-27</a></li>
+                    <li><a href="epfo-new-rules-2026-epf-wage-ceiling-hiked-to-rs-25000.html">🔥 EPFO Wage Ceiling Hiked to ₹25k</a></li>
+                    <li><a href="tds-mismatch-capital-gains-error-wrong-forms-income-tax-act.html">🔥 3 Critical Income Tax Risks</a></li>
                     <li><a href="#caseStudy1">→ Case 1: Automotive MSME ITC Recovery</a></li>
                     <li><a href="#caseStudy2">→ Case 2: SaaS Zero-Rated Export Refund</a></li>
                     <li><a href="#caseStudy3">→ Case 3: Cold-Chain GTA RCM Audit</a></li>
@@ -228,6 +242,9 @@
                 <!-- Category Filters Bar -->
                 <div class="blog-filters-bar" id="blogCategoryFilters">
                     <button class="filter-btn active" data-cat="all" onclick="filterBlogCategory('all')">All Categories</button>
+                    <button class="filter-btn" data-cat="Direct Tax &amp; TDS" onclick="filterBlogCategory('Direct Tax &amp; TDS')">Direct Tax &amp; TDS</button>
+                    <button class="filter-btn" data-cat="Payroll &amp; EPFO" onclick="filterBlogCategory('Payroll &amp; EPFO')">Payroll &amp; EPFO</button>
+                    <button class="filter-btn" data-cat="Income Tax Compliance" onclick="filterBlogCategory('Income Tax Compliance')">Income Tax</button>
                     <button class="filter-btn" data-cat="Input Tax Credit" onclick="filterBlogCategory('Input Tax Credit')">Input Tax Credit</button>
                     <button class="filter-btn" data-cat="GST Refunds" onclick="filterBlogCategory('GST Refunds')">GST Refunds</button>
                     <button class="filter-btn" data-cat="GST Invoicing" onclick="filterBlogCategory('GST Invoicing')">GST Invoicing</button>
@@ -236,6 +253,108 @@
 
                 <!-- Articles Grid -->
                 <div class="blog-grid" id="blogListingGrid">
+                    <!-- New Article 1: TDS Rate Chart -->
+                    <article class="blog-card" data-category="Direct Tax &amp; TDS" data-tags="gst calculator tds tds-rates form-26q income-tax">
+                        <div class="blog-card-media">
+                            <img src="images/blog-tds-rate-chart-2026.svg" alt="gst calculator" class="blog-card-img" width="800" height="450" loading="lazy">
+                            <span class="blog-category-badge">Direct Tax &amp; TDS</span>
+                            <span class="blog-read-time">⏱ 10 min read</span>
+                        </div>
+                        <div class="blog-card-body">
+                            <div class="blog-card-meta">
+                                <span>📅 October 23, 2026</span>
+                                <span>•</span>
+                                <span>🏛️ Advisory Desk</span>
+                            </div>
+                            <h3 class="blog-card-title">
+                                <a href="tds-rate-chart-2026-27.html">TDS Rate Chart 2026-27 (FY 2026-27): Complete Section-Wise Guide, Thresholds &amp; Deadlines</a>
+                            </h3>
+                            <p class="blog-card-excerpt">
+                                Explore the updated TDS Rate Chart for FY 2026-27 (AY 2027-28). Comprehensive breakdown of Section 194C, 194J, 194I, 194Q, thresholds, deposit deadlines, and non-PAN penalties.
+                            </p>
+                            <div class="blog-card-tags">
+                                <a href="blog.html?tag=tds" class="blog-tag-chip">#tds</a>
+                                <a href="blog.html?tag=tds-rates" class="blog-tag-chip">#tds-rates</a>
+                                <a href="blog.html?tag=form-26q" class="blog-tag-chip">#form-26q</a>
+                                <a href="blog.html?tag=income-tax" class="blog-tag-chip">#income-tax</a>
+                            </div>
+                            <div class="blog-card-footer">
+                                <div class="blog-author-info">
+                                    <div class="blog-author-avatar">⚖️</div>
+                                    <span>Tax Advisory Desk</span>
+                                </div>
+                                <a href="tds-rate-chart-2026-27.html" class="blog-read-link">Read Full Guide →</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- New Article 2: EPFO Wage Ceiling Hiked -->
+                    <article class="blog-card" data-category="Payroll &amp; EPFO" data-tags="gst calculator epfo pf-wage-ceiling pension salary-restructuring">
+                        <div class="blog-card-media">
+                            <img src="images/blog-epfo-wage-ceiling-2026.svg" alt="gst calculator" class="blog-card-img" width="800" height="450" loading="lazy">
+                            <span class="blog-category-badge">Payroll &amp; EPFO</span>
+                            <span class="blog-read-time">⏱ 8 min read</span>
+                        </div>
+                        <div class="blog-card-body">
+                            <div class="blog-card-meta">
+                                <span>📅 October 23, 2026</span>
+                                <span>•</span>
+                                <span>🏛️ Payroll Desk</span>
+                            </div>
+                            <h3 class="blog-card-title">
+                                <a href="epfo-new-rules-2026-epf-wage-ceiling-hiked-to-rs-25000.html">EPFO New Rules 2026: EPF Wage Ceiling Hiked to Rs 25000 — In-Depth Analysis of Salary, Pension &amp; Employer Impact</a>
+                            </h3>
+                            <p class="blog-card-excerpt">
+                                Explore the EPFO 2026 wage ceiling hike from Rs 15,000 to Rs 25,000. Practical mathematical breakdown of take-home salary changes, EPS pension benefits, and employer CTC adjustments.
+                            </p>
+                            <div class="blog-card-tags">
+                                <a href="blog.html?tag=epfo" class="blog-tag-chip">#epfo</a>
+                                <a href="blog.html?tag=pf-wage-ceiling" class="blog-tag-chip">#pf-wage-ceiling</a>
+                                <a href="blog.html?tag=pension" class="blog-tag-chip">#pension</a>
+                            </div>
+                            <div class="blog-card-footer">
+                                <div class="blog-author-info">
+                                    <div class="blog-author-avatar">🏢</div>
+                                    <span>Payroll Compliance</span>
+                                </div>
+                                <a href="epfo-new-rules-2026-epf-wage-ceiling-hiked-to-rs-25000.html" class="blog-read-link">Read Full Guide →</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- New Article 3: TDS Mismatch & Capital Gains -->
+                    <article class="blog-card" data-category="Income Tax Compliance" data-tags="gst calculator tds-mismatch capital-gains itr-forms income-tax-notices">
+                        <div class="blog-card-media">
+                            <img src="images/blog-tds-mismatch-tax-risks.svg" alt="gst calculator" class="blog-card-img" width="800" height="450" loading="lazy">
+                            <span class="blog-category-badge">Income Tax Compliance</span>
+                            <span class="blog-read-time">⏱ 9 min read</span>
+                        </div>
+                        <div class="blog-card-body">
+                            <div class="blog-card-meta">
+                                <span>📅 October 23, 2026</span>
+                                <span>•</span>
+                                <span>🏛️ Scrutiny Desk</span>
+                            </div>
+                            <h3 class="blog-card-title">
+                                <a href="tds-mismatch-capital-gains-error-wrong-forms-income-tax-act.html">TDS Mismatch, Capital gains Error &amp; Wrong Forms: 3 Risks Under Income Tax Act 2025</a>
+                            </h3>
+                            <p class="blog-card-excerpt">
+                                Discover the 3 most dangerous compliance pitfalls under the updated Income Tax Act: TDS mismatches, Schedule CG capital gains errors, and Section 139(9) defective form notices.
+                            </p>
+                            <div class="blog-card-tags">
+                                <a href="blog.html?tag=tds-mismatch" class="blog-tag-chip">#tds-mismatch</a>
+                                <a href="blog.html?tag=capital-gains" class="blog-tag-chip">#capital-gains</a>
+                                <a href="blog.html?tag=itr-forms" class="blog-tag-chip">#itr-forms</a>
+                            </div>
+                            <div class="blog-card-footer">
+                                <div class="blog-author-info">
+                                    <div class="blog-author-avatar">⚡</div>
+                                    <span>Litigation Advisory</span>
+                                </div>
+                                <a href="tds-mismatch-capital-gains-error-wrong-forms-income-tax-act.html" class="blog-read-link">Read Full Guide →</a>
+                            </div>
+                        </div>
+                    </article>
                     <!-- Blog 1 -->
                     <article class="blog-card" data-category="Input Tax Credit" data-tags="gst calculator itc gstr-2b msme">
                         <div class="blog-card-media">
