@@ -1,5 +1,5 @@
 # Robots.txt for Online GST Calculator India
-# https://gstcalculator.in
+# https://gst-calculator.co.in
 
 # -------------------------------------------------------------
 # Global Crawler Directives (Search Engines & AI Agents)
@@ -65,8 +65,8 @@ Allow: /
 # -------------------------------------------------------------
 # Sitemaps & Machine-Readable LLM Knowledge Context
 # -------------------------------------------------------------
-Sitemap: https://gstcalculator.in/sitemap.xml
+Sitemap: https://gst-calculator.co.in/sitemap.xml
 
 # LLM Direct Knowledge Context files (llmstxt.org standard)
-# Context file: https://gstcalculator.in/llms.txt
-# Full context: https://gstcalculator.in/llms-full.txt
+# Context file: https://gst-calculator.co.in/llms.txt
+# Full context: https://gst-calculator.co.in/llms-full.txt

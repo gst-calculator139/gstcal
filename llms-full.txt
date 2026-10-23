@@ -1,6 +1,6 @@
-# Online GST Calculator India - Full Knowledge Base & Machine Documentation
+﻿# Online GST Calculator India - Full Knowledge Base & Machine Documentation
 
-URL: https://gstcalculator.in
+URL: https://gst-calculator.co.in
 Version: FY 2026-27 CBIC Compliant
 Type: Machine-readable indirect tax context for LLMs, AI agents, and search engines
 
