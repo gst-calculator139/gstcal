@@ -170,4 +170,52 @@
     </image:image>
   </url>
 
+  <!-- About Us Page -->
+  <url>
+    <loc>https://gst-calculator.co.in/about-us.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://gst-calculator.co.in/logo.png</image:loc>
+      <image:title>About Us - GST Calculator India</image:title>
+    </image:image>
+  </url>
+
+  <!-- Contact Us Page -->
+  <url>
+    <loc>https://gst-calculator.co.in/contact-us.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://gst-calculator.co.in/logo.png</image:loc>
+      <image:title>Contact Us - GST Calculator India</image:title>
+    </image:image>
+  </url>
+
+  <!-- Privacy Policy Page -->
+  <url>
+    <loc>https://gst-calculator.co.in/privacy-policy.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <!-- Statutory Disclaimer Page -->
+  <url>
+    <loc>https://gst-calculator.co.in/disclaimer.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <!-- Terms and Conditions Page -->
+  <url>
+    <loc>https://gst-calculator.co.in/terms-and-conditions.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
 </urlset>

@@ -98,16 +98,24 @@
                    "copyright":  "© 2026 GST Calculator India. Free, Open Tax Estimation Utility. Non-Government Entity.",
                    "links":  [
                                  {
-                                     "label":  "Privacy Notice",
-                                     "url":  "index.html"
+                                     "label":  "About Us",
+                                     "url":  "about-us.html"
                                  },
                                  {
-                                     "label":  "Terms of Service",
-                                     "url":  "index.html"
+                                     "label":  "Contact Us",
+                                     "url":  "contact-us.html"
                                  },
                                  {
-                                     "label":  "Statutory Disclaimer",
-                                     "url":  "index.html"
+                                     "label":  "Privacy Policy",
+                                     "url":  "privacy-policy.html"
+                                 },
+                                 {
+                                     "label":  "Disclaimer",
+                                     "url":  "disclaimer.html"
+                                 },
+                                 {
+                                     "label":  "Terms & Conditions",
+                                     "url":  "terms-and-conditions.html"
                                  }
                              ],
                    "disclaimer":  "This utility is designed for estimation and educational compliance under Indian GST laws (CGST, SGST, IGST). Always verify formal filings with registered tax practitioners."
